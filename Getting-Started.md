@@ -14,6 +14,8 @@ dependencies {
   runtime "mezz.jei:jei_${mc_version}:${jei_version}"
 }
 ```
+Note that the `repositories` section belongs outside the `buildscript` area.
+
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.10.2`)  
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e `3.13.0.330`)
 
