@@ -31,7 +31,7 @@ For a list of available JEI versions, see [CurseForge](https://minecraft.cursefo
 You can see the [Forestry build.gradle](https://github.com/ForestryMC/ForestryMC/blob/mc-1.10/build.gradle) for an example of this being used.  
 There are many more examples from mods in the [[List of Plugin Implementations|List-of-Plugin-Implementations]].
 
-# Running Gradle
+# Troubleshooting
 
 If you have not set up a project with gradle before, or are having issues with it in general, I recommend cpw's videos on how to set up Minecraft Forge projects in IntelliJ Idea.
  * [How to set up a New Project](https://www.youtube.com/watch?v=PfmlNiHonV0)
