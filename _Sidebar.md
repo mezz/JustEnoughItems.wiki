@@ -9,9 +9,9 @@
   * [[Hiding Items|Hiding-Items]]
   * [[Item Subtypes|Item-Subtypes]]
 3. [[Recipes Overview|Recipes-Overview]]
+  * [[Recipe Categories|Recipe-Categories]]
   * [[Recipe Wrappers|Recipe-Wrappers]]
   * [[Recipe Handlers|Recipe-Handlers]]
-  * [[Recipe Categories|Recipe-Categories]]
 4. Must-Have Extras
   * [[Recipe Category Crafting Items|Recipe-Category-Crafting-Items]]
   * [[Recipe Transfer Handlers|Recipe-Transfer-Handlers]]
