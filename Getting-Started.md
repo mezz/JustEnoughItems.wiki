@@ -46,6 +46,6 @@ If you're still stuck and getting frustrated, check out the [#ForgeGradle channe
 
 The example script only compiles against the API, which is very stable. When you run your mod (runtime), the full JEI will run as well so that you can still test with it in development.
 
-If you make the mistake of compiling against the regular mod jar and then use classes from JEI that are not in the API, your mod could break any time JEI updates. 
+If you make the mistake of compiling against the full mod jar and then use classes from JEI that are not in the API, your mod could break any time JEI updates. 
 
 If you find that you need a feature that is not in the API, be sure to [ask on the issue tracker](https://github.com/mezz/JustEnoughItems/issues).
