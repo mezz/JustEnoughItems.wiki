@@ -1,9 +1,17 @@
 # Vanilla Recipes
 
 JEI has built-in handling for recipes from the following classes:   
-`ShapedOreRecipe`, `ShapedRecipes`, `ShapelessOreRecipe`, `ShapelessRecipes`,  
-`VanillaBrewingRecipe`, `BrewingRecipe`, `BrewingOreRecipe`  
-as well as anything registered with `FurnaceRecipes` and any fuels that satisfy `TileEntityFurnace.isItemFuel`.
+* Crafting: 
+ * `ShapedOreRecipe`, `ShapedRecipes`, 
+ * `ShapelessOreRecipe`, `ShapelessRecipes`
+* Brewing
+ * `VanillaBrewingRecipe`, 
+ * `BrewingRecipe`, `BrewingOreRecipe`  
+ * Items that satisfy `PotionHelper.isReagent`
+* Smelting
+ * Anything registered in `FurnaceRecipes` 
+* Fuels
+ * Items that satisfy `TileEntityFurnace.isItemFuel`.
 
 Support for all of these is added in the `VanillaPlugin`, and using the same API as any other mod plugin.
 
@@ -12,7 +20,7 @@ If your recipe is not one of those listed above, it is a Modded Recipe.
 # Modded Recipes
 
 To add support for your Modded Recipes to JEI, you have to [[create a plugin|Creating-Plugins]].  
-Next, fill out your plugin's `register` method.  
+Next, it's time to fill out your plugin's `register` method.  
 In `register`, the plugin is passed the `IModRegistry` which can be used to add recipes to JEI.
 
 There are three important classes for recipes:
@@ -29,10 +37,28 @@ There are three important classes for recipes:
  * Draws the recipe background and any category-specific information on the screen.
  * Sets recipe layout information for clickable ingredients on the screen.
 
-# Implementation
+# Modded Recipe Implementation
 
-If you have a unique category of recipes, you will have to implement all three of the above classes and register them with JEI.
+### Adding a description page for an item:
 
-If you are adding Modded Recipes to an existing category, you will only have to create a wrapper and a handler. The UIDs for recipe categories added by JEI are listed in `VanillaRecipeCategoryUid`.
+JEI has built-in support for recipes that serve as item descriptions.  
+Simply register your item and its description with `IModRegistry.addDescription`.  
 
-To add Modded Recipes to the Vanilla Crafting category, your recipe wrapper must implement `ICraftingRecipeWrapper` or `IShapedCraftingRecipeWrapper`.
+### Adding Modded Recipes to a new recipe category:
+
+1. Implement a [[Recipe Category|Recipe-Categories]], [[Recipe Wrapper|Recipe-Wrappers]], and [[Recipe Handler|Recipe-Handlers]].
+
+2. Register your [[Recipe Category|Recipe-Categories]] using `IModRegistry.addRecipeCategories` and register your [[Recipe Handler|Recipe-Handlers]] with `IModRegistry.addRecipeHandlers`.  
+
+3. Add your regular recipes with `IModRegistry.addRecipes`. They will be converted to [[Recipe Wrapper|Recipe-Wrappers]] by your [[Recipe Handler|Recipe-Handlers]] at runtime by calling `IRecipeHandler.getRecipeWrapper`.  
+
+### Adding Modded Recipes to an existing category:
+1. Only implement a [[Recipe Wrapper|Recipe-Wrappers]] and a [[Recipe Handler|Recipe-Handlers]]. 
+ * Use an existing UID for the recipe category UID in your [[Recipe Handler|Recipe-Handlers]].  
+The UIDs for recipe categories added by JEI are listed in `VanillaRecipeCategoryUid`.
+Other mods should list their usable category UIDs in their own API somewhere.
+ * If you are adding to the Vanilla Crafting Recipe Category in particular, your [[Recipe Wrapper|Recipe-Wrappers]] must implement `ICraftingRecipeWrapper` or `IShapedCraftingRecipeWrapper`.
+
+2. Register your [[Recipe Handler|Recipe-Handlers]] by using `IModRegistry.addRecipeHandlers`. 
+
+3. Add your regular recipes with `IModRegistry.addRecipes`. They will be converted to [[Recipe Wrapper|Recipe-Wrappers]] by your [[Recipe Handler|Recipe-Handlers]] at runtime by a call to `IRecipeHandler.getRecipeWrapper`.  
