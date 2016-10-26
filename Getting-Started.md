@@ -17,7 +17,7 @@ dependencies {
   runtime "mezz.jei:jei_${mc_version}:${jei_version}"
 }
 ```
-Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
+>Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
 
 # Choose a Version
 
