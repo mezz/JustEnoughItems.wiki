@@ -6,7 +6,7 @@ A recipe handler is the glue that lets JEI understand one recipe class.
 
 1. Tell JEI about one specific recipe class. (example: `ShapedOreRecipe.class`)
   * The recipe's class.
-  * The recipe's [[Recipe Category|Recipe-Categories]]
+  * The recipe's [[Recipe Category|Recipe-Categories]].
 2. Wrap recipes of that class into recipe wrappers.
 3. Validate recipes at runtime to make sure they're good to show the player.
 
