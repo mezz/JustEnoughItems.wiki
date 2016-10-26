@@ -15,7 +15,7 @@ IRecipeTransferRegistry recipeTranferRegistry = modRegistry.getRecipeTransferReg
 
 ## Basic Handlers
 
-A Basic handler is for basic machine GUIs. You define the slots for the recipe, and the slots for the inventory (including player inventory) and JEI will create a handler. Magic!
+A Basic handler is all that's needed for most machine GUIs. You define the slots for the recipe, and the slots for the inventory (including player inventory) and JEI will create a handler. Magic!
 
 ## Complete Control
 
