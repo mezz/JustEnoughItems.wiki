@@ -1,3 +1,5 @@
+[[Home]]
+
 1. Setup
  * [[Getting Started|Getting-Started]]
  * [[Create your plugin|Creating-Plugins]]
