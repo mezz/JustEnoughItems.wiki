@@ -20,6 +20,13 @@ A recipe wrapper takes a recipe an "wraps" it, and exposes properties that JEI n
 3. Handles clicks for specific areas on the recipe.
   * May be used for buttons or other functions.
 
-## Documentation
+# Implementation
+
+There are several `@Deprecated` methods that don't need to be filled out. To avoid those and other optional methods, make sure your implementation extends `BlankRecipeWrapper`. Then it can just override the methods that are important and ignore the others.
+
+The implementation here is centered around filling out `IRecipeWrapper.getIngredients`.  
+Take a look at recipe wrappers from the [[List of Plugin Implementations|List-of-Plugin-Implementations]] for a better understanding of how it works.
+
+# Full Documentation
 
 See `IRecipeWrapper`.
