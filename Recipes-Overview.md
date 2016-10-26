@@ -13,7 +13,7 @@ JEI has built-in handling for recipes from the following classes:
 * Fuels
  * Items that satisfy `TileEntityFurnace.isItemFuel`.
 
-Support for all of these is added in the `VanillaPlugin`, and using the same API as any other mod plugin.
+Support for all of these is added in the `VanillaPlugin`, using the same API as any other mod plugin.
 
 If your recipe is not one of those listed above, it is a Modded Recipe.
 
