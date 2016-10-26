@@ -9,10 +9,11 @@ Once you've done that, [[Create your plugin|Creating-Plugins]] and take a look b
   * [[Hiding Items|Hiding-Items]]
   * [[Item Subtypes|Item-Subtypes]]
   * [[Recipe-Crafting Items|Recipe-Crafting-Items]]
-2. Recipes
+2. [[Recipes Overview|Recipes-Overview]]
   * [[Recipe Wrappers|Recipe-Wrappers]]
   * [[Recipe Handlers|Recipe-Handlers]]
   * [[Recipe Categories|Recipe-Categories]]
   * [[Recipe Transfer Handlers|Recipe-Transfer-Handlers]]
+  * [[Recipe Click Areas|Recipe-Click-Areas]]
 3. Advanced
   * [[Non-Item Ingredients|Non-Item-Ingredients]]
