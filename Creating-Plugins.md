@@ -17,7 +17,7 @@ Plugins are broken into several stages.
  * This is where plugins tell JEI how to handle items that have subtypes that depend on NBT or capabilities instead of meta.     
  * See the page on [[Item Subtypes|Item-Subtypes]].
 2. `registerIngredients`
- * This is an advanced section where plugins tell JEI about [[ingredients|Basic-Terms]]. 
+ * This is an advanced section where plugins tell JEI about ingredients. 
  * The Vanilla plugin registers `ItemStack` and `FluidStack` as ingredients here. 
  * Just about anything can be an ingredient. To add your own, see [[Non-Item Ingredients|Non-Item-Ingredients]].
 3. `register`
