@@ -6,7 +6,7 @@ A recipe wrapper takes a recipe an "wraps" it, and exposes properties that JEI n
 
 1. `IRecipeWrapper.getIngredients` fills out a list of ingredients with a standard format.  
   * This is used by JEI to figure out what the recipe's inputs and outputs are, for ingredient lookups.
-  * Normally a recipe wrapper has a regular recipe internally, and it's job is to fill out this standard ingredient format by using information from the recipe.
+  * Normally a wrapper has a recipe as a field internally, and the wrapper's job is to fill out the standard ingredient format by using information from the recipe.
 
 ## Optional Abilities of a recipe wrapper:
 
