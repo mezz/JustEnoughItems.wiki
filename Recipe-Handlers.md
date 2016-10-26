@@ -14,6 +14,12 @@ A recipe handler is the glue that lets JEI understand one recipe class.
 
 None
 
-## Documentation
+# Implementation
+
+This class is short and almost pure boilerplate. Just fill in the blanks with the right information for your recipe in order to connect it with the corresponding [[Recipe Wrapper|Recipe-Wrappers]] and [[Recipe Category|Recipe-Categories]].
+
+When checking if the recipe is valid, it's good practice to log errors you find. That way if a recipe is "missing" because it was invalid, there is at least a reason in the log that can be useful for debugging later.
+
+# Full Documentation
 
 See `IRecipeHandler`.
