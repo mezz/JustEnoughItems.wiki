@@ -11,7 +11,7 @@
   * [[Recipe Wrappers|Recipe-Wrappers]]
   * [[Recipe Handlers|Recipe-Handlers]]
   * [[Recipe Categories|Recipe-Categories]]
-4. Extras
+4. Must-Have Extras
   * [[Recipe Category Crafting Items|Recipe-Category-Crafting-Items]]
   * [[Recipe Transfer Handlers|Recipe-Transfer-Handlers]]
   * [[Recipe Click Areas|Recipe-Click-Areas]]
