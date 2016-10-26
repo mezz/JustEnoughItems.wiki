@@ -1,5 +1,4 @@
 [[Home]]
-[[List of Plugin Implementations|List-of-Plugin-Implementations]]
 
 1. Setup
  * [[Getting Started|Getting-Started]]
@@ -19,3 +18,5 @@
   * [[Recipe Click Areas|Recipe-Click-Areas]]
 5. Advanced
   * [[Non-Item Ingredients|Non-Item-Ingredients]]
+
+[[List of Plugin Implementations|List-of-Plugin-Implementations]]
