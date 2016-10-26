@@ -14,7 +14,7 @@ Plugins are broken into several stages. This page covers the `register` section 
 If your mod does not need to implement all of these sections, it can extend `BlankModPlugin`. It is an abstract class that implements `IModPlugin` and does nothing, so you can override only the sections you care about.
 
 1. `registerItemSubtypes`
- * This is where you tell JEI how to handle items that have subtypes that depend on NBT or capabilities instead of meta.     
+ * This is where plugins tell JEI how to handle items that have subtypes that depend on NBT or capabilities instead of meta.     
  * See the page on [[Item Subtypes|Item-Subtypes]].
 2. `registerIngredients`
  * This is an advanced section where plugins tell JEI about ingredients. 
