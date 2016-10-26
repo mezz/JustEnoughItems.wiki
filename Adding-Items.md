@@ -8,12 +8,11 @@ JEI automatically adds items from the following sources:
 
 # Adding Items
 
-If you want to add items to JEI, make sure they are registered correctly.  
+ * If you want to add items to JEI, just make sure they are registered with the game correctly.  
 
-If a subtype of your item is missing, make sure it is in your mod's creative tabs.
-
-If an item is in your creative tabs but not JEI, it probably thinks the item is a duplicate of a similar item.  
-To resolve this issue see the section on [[Item Subtypes|Item-Subtypes]].
+ * If a subtype of your item is missing, make sure it is in your mod's creative tabs.
+  * If it's in the creative tab but still missing, JEI probably thinks the item is a duplicate of a similar item.  
+ To resolve this issue see the section on [[Item Subtypes|Item-Subtypes]].
 
 # Removing Items
 
