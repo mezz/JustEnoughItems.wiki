@@ -22,7 +22,7 @@ Plugins are broken into several stages.
  * Just about anything can be an ingredient. To add your own, see [[Non-Item Ingredients|Non-Item-Ingredients]].
 3. `register`
  * The bulk of item and recipe registration is done here.
- * [[Recipes Overview|Recipes-Overview]]
+ * See the page on [[Recipes Overview|Recipes-Overview]]
 4. `onRuntimeAvailable`
  * Mods that interact directly with JEI at runtime will get an instance of the `IJeiRuntime` here.
 
