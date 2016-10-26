@@ -31,7 +31,7 @@ The way the recipe lays out on the screen depends on the background's size.
  * Be sure to check how your recipe looks at different GUI scales in Minecraft. JEI will try to display more recipes when the GUI scale is smaller.
 
 ## Setting the recipe layout
-For a better understanding of this process, follow along with the `IRecipeCategory` implementations in the [[List of Plugin Implementations|List-of-Plugin-Implementations]].
+For a better understanding of this process, follow along with one of the `IRecipeCategory` implementations in the [[List of Plugin Implementations|List-of-Plugin-Implementations]].
 
 In `IRecipeCategory.setRecipe`, the layout of ingredients is defined from a single `IRecipeWrapper`.
 The `IRecipeLayout` can be set up here to display ingredients that have tooltips and can be clicked.
