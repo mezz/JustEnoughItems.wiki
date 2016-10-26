@@ -8,7 +8,7 @@ A recipe handler is the glue that lets JEI understand one recipe class.
   * The recipe's class.
   * The recipe's [[Recipe Category|Recipe-Categories]].
 2. Wrap recipes of that class into recipe wrappers.
-3. Validate recipes at runtime to make sure they're good to show the player.
+3. Validate recipes at runtime to make sure they should be shown to the player.
 
 ## Optional Abilities of a recipe handler:
 
