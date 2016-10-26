@@ -1,0 +1,11 @@
+# The Subtype Problem
+
+Items can have unlimited variations by using NBT or capabilities. Not all of those variations are important for recipes. 
+>Example: Your mod has a backpack that holds items, so it has a lot of NBT data. It has an upgrade recipe that only cares about the color of the backpack, but not the contents. How can JEI pay attention to the color but ignore the contents?
+
+# The Subtype Solution
+
+The `ISubtypeRegistry` allows plugins to tell JEI what makes an item unique, and use that information for comparing and looking up items.
+>Example: Forestry bees have tons of NBT defining their genetics. The Forestry JEI plugin uses the subtype registry to tell JEI to only look at the bee's species when comparing them and looking up recipes involving bees.
+
+To register your item's subtypes, first [[create your plugin|Creating-Plugins]], then you are passed the `ISubtypeRegistry` in your plugin's `registerItemSubtypes` method.
