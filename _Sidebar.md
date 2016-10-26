@@ -5,7 +5,7 @@
   * [[Adding Items|Adding-Items]]
   * [[Hiding Items|Hiding-Items]]
   * [[Item Subtypes|Item-Subtypes]]
-  * [[Recipe-Crafting Items|Recipe-Crafting-Items]]
+  * [[Recipe Category Crafting Items|Recipe-Category-Crafting-Items]]
 2. [[Recipes Overview|Recipes-Overview]]
   * [[Recipe Wrappers|Recipe-Wrappers]]
   * [[Recipe Handlers|Recipe-Handlers]]
