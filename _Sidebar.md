@@ -1,3 +1,6 @@
+1. Setup
+ * [[Getting Started|Getting-Started]]
+ * [[Create your plugin|Creating-Plugins]]
 1. Item Ingredients
   * [[Adding Items|Adding-Items]]
   * [[Hiding Items|Hiding-Items]]
