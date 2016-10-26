@@ -46,7 +46,7 @@ Simply register your item and its description with `IModRegistry.addDescription`
 
 ### Adding Modded Recipes to a new recipe category:
 
-1. Implement a [[Recipe Category|Recipe-Categories]], [[Recipe Wrapper|Recipe-Wrappers]], and [[Recipe Handler|Recipe-Handlers]].
+1. Implement a [[Recipe Wrapper|Recipe-Wrappers]], [[Recipe Handler|Recipe-Handlers]], and [[Recipe Category|Recipe-Categories]].
 
 2. Register your [[Recipe Category|Recipe-Categories]] using `IModRegistry.addRecipeCategories` and register your [[Recipe Handler|Recipe-Handlers]] with `IModRegistry.addRecipeHandlers`.  
 
