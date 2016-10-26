@@ -19,6 +19,28 @@ See `VanillaRecipeCraftingUid` for more information about these recipe categorie
 1. Draw extra elements and animations on the screen.
  * Some categories may need to draw extra slots or other elements not drawn by the background.
 
-## Documentation
+# Implementation
+
+Fill out the required methods for the UID and Title.
+
+## Defining the Background and other images
+There are helpful methods in `IGuiHelper` for drawing cropped resources on the screen.  
+The way the recipe lays out on the screen depends on the background's size.
+ * The less height the background has, the more recipes fit on one screen.
+ * Backgrounds may need extra padding to fit text without running into the next recipe.
+ * Be sure to check how your recipe looks at different GUI scales in Minecraft. JEI will try to display more recipes when the GUI scale is smaller.
+
+## Setting the recipe layout
+For a better understanding of this process, see the `IRecipeCategory` implementations in the [[List of Plugin Implementations|List-of-Plugin-Implementations]].
+In `IRecipeCategory.setRecipe`, the layout of ingredients is defined from a single `IRecipeWrapper`.
+The `IRecipeLayout` can be set up here to display ingredients that have tooltips and can be clicked.
+
+1. From the `IRecipeLayout`, get the `ItemStack`, `FluidStack`, or other `IGuiIngredientGroup` that you want to place.
+2. Init the `IGuiIngredientGroup` with the locations the ingredients should be drawn.
+3. Set the ingredients in the `IGuiIngredientGroup` using the various set methods.
+
+
+
+# Full Documentation
 
 See `IRecipeCategory`.
