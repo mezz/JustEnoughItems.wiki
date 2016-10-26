@@ -1,4 +1,5 @@
 [[Home]]
+[[List of Plugin Implementations|List-of-Plugin-Implementations]]
 
 1. Setup
  * [[Getting Started|Getting-Started]]
