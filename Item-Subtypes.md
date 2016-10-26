@@ -6,6 +6,6 @@ Items can have unlimited variations by using NBT or capabilities. Not all of tho
 # The Subtype Solution
 
 The `ISubtypeRegistry` allows plugins to tell JEI what makes an item unique, and use that information for comparing and looking up items.
->Example: Forestry bees have tons of NBT defining their genetics. The Forestry JEI plugin uses the subtype registry to tell JEI to only look at the bee's species when comparing them and looking up recipes involving bees.
+>Example: Forestry bees have tons of NBT defining their genetics. The Forestry JEI plugin uses the subtype registry to tell JEI to only look at the bee's species when comparing them and when looking up recipes involving bees.
 
 To register your item's subtypes, first [[create your plugin|Creating-Plugins]], then you are passed the `ISubtypeRegistry` in your plugin's `registerItemSubtypes` method.
