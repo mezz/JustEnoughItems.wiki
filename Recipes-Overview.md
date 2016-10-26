@@ -42,6 +42,7 @@ There are three important classes for recipes:
 ### Adding a description page for an item:
 
 [[images/description-page.gif]]
+
 1. JEI has built-in support for recipes that serve as item descriptions.  
 Simply register your item and its description with `IModRegistry.addDescription`.  
 
