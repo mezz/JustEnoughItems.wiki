@@ -33,8 +33,8 @@ The way the recipe lays out on the screen depends on the background's size.
 ## Setting the recipe layout
 For a better understanding of this process, follow along with one of the `IRecipeCategory` implementations in the [[List of Plugin Implementations|List-of-Plugin-Implementations]].
 
-In `IRecipeCategory.setRecipe`, the layout of ingredients is defined from a single `IRecipeWrapper`.
-The `IRecipeLayout` can be set up here to display ingredients that have tooltips and can be clicked.
+In `IRecipeCategory.setRecipe`, the category will define the layout of ingredients for a single `IRecipeWrapper`.
+The `IRecipeLayout` is set up here to display ingredients, that each have tooltips and can be clicked to navigate to other recipes.
 
 1. From the `IRecipeLayout`, get the `ItemStack`, `FluidStack`, or other `IGuiIngredientGroup` that you want to place.
 2. Init the `IGuiIngredientGroup` with the locations the ingredients should be drawn.
