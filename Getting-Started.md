@@ -1,4 +1,7 @@
-You can integrate and automatically download JEI using Gradle by adding the following to your build script:
+# Set up your Gradle build script
+
+You can integrate and automatically download JEI for your mod project using Gradle.  
+Just add the following to your build script:  
 ```gradle
 repositories {
   maven {
@@ -14,13 +17,22 @@ dependencies {
   runtime "mezz.jei:jei_${mc_version}:${jei_version}"
 }
 ```
-Note that the `repositories` section belongs outside the `buildscript` area.
+Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
+
+# Choose a Version
 
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.10.2`)  
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e `3.13.0.330`)
 
-For a list of available JEI versions, [see the maven listing here](http://dvs1.progwml6.com/files/maven/mezz/jei/).
+For a list of available JEI versions, see [CurseForge](https://minecraft.curseforge.com/projects/just-enough-items-jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
 
-You can see the [Forestry build.gradle](https://github.com/ForestryMC/ForestryMC/blob/mc-1.10/build.gradle) for an example of this being used.
+# Examples
 
-The example script only compiles against the API. If you compile against the regular mod jar and then use classes from JEI that are not in the API, your mod could break any time JEI updates. By comparison, the API is extremely stable and reliable. If you need a feature that is not in the API, be sure to [ask on the issue tracker](https://github.com/mezz/JustEnoughItems/issues).
+You can see the [Forestry build.gradle](https://github.com/ForestryMC/ForestryMC/blob/mc-1.10/build.gradle) for an example of this being used.  
+There are more examples in the [[List of Plugin Implementations|List-of-Plugin-Implementations]]
+
+# Compile against the API for stability
+
+The example script only compiles against the API, which is very stable. If you compile against the regular mod jar and then use classes from JEI that are not in the API, your mod could break any time JEI updates. 
+
+If you find that you need a feature that is not in the API, be sure to [ask on the issue tracker](https://github.com/mezz/JustEnoughItems/issues).
