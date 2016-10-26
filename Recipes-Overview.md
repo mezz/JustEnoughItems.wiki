@@ -25,17 +25,17 @@ In `register`, the plugin is passed the `IModRegistry` which can be used to add 
 
 There are three important classes for recipes:
 
-1. [[Recipe Wrappers|Recipe-Wrappers]]
- * Represents a single recipe in a format that JEI can understand.
- * Draws recipe-specific information on the screen.
-2. [[Recipe Handlers|Recipe-Handlers]]
- * Ties a recipe class to a recipe category.
- * Turns normal recipes into recipe wrappers.
- * Checks that recipes are valid.
-3. [[Recipe Categories|Recipe-Categories]]
+1. [[Recipe Categories|Recipe-Categories]]
  * Represents a category of recipe, like "Crafting" or "Smelting".
  * Draws the recipe background and any category-specific information on the screen.
  * Sets recipe layout information for clickable ingredients on the screen.
+2. [[Recipe Wrappers|Recipe-Wrappers]]
+ * Represents a single recipe in a format that JEI can understand.
+ * Draws recipe-specific information on the screen.
+3. [[Recipe Handlers|Recipe-Handlers]]
+ * Ties a recipe class to a recipe category.
+ * Turns normal recipes into recipe wrappers.
+ * Checks that recipes are valid.
 
 # Modded Recipe Implementation
 
@@ -46,7 +46,7 @@ Simply register your item and its description with `IModRegistry.addDescription`
 
 ### Adding Modded Recipes to a new recipe category:
 
-1. Implement a [[Recipe Wrapper|Recipe-Wrappers]], [[Recipe Handler|Recipe-Handlers]], and [[Recipe Category|Recipe-Categories]].
+1. Implement a [[Recipe Category|Recipe-Categories]], [[Recipe Wrapper|Recipe-Wrappers]], and [[Recipe Handler|Recipe-Handlers]].
 
 2. Register your [[Recipe Category|Recipe-Categories]] using `IModRegistry.addRecipeCategories` and register your [[Recipe Handler|Recipe-Handlers]] with `IModRegistry.addRecipeHandlers`.  
 
