@@ -3,16 +3,17 @@
 1. Setup
  * [[Getting Started|Getting-Started]]
  * [[Create your plugin|Creating-Plugins]]
-1. Item Ingredients
+2. Item Ingredients
   * [[Adding Items|Adding-Items]]
   * [[Hiding Items|Hiding-Items]]
   * [[Item Subtypes|Item-Subtypes]]
-2. [[Recipes Overview|Recipes-Overview]]
+3. [[Recipes Overview|Recipes-Overview]]
   * [[Recipe Wrappers|Recipe-Wrappers]]
   * [[Recipe Handlers|Recipe-Handlers]]
   * [[Recipe Categories|Recipe-Categories]]
+4. Extras
   * [[Recipe Category Crafting Items|Recipe-Category-Crafting-Items]]
   * [[Recipe Transfer Handlers|Recipe-Transfer-Handlers]]
   * [[Recipe Click Areas|Recipe-Click-Areas]]
-3. Advanced
+5. Advanced
   * [[Non-Item Ingredients|Non-Item-Ingredients]]
