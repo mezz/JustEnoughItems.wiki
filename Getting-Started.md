@@ -44,7 +44,7 @@ If you're still stuck and getting frustrated, check out the [#ForgeGradle channe
 
 # Why compile against the API?
 
-The example script only compiles against the API, which is very stable. When you run your mod (runtime), the full JEI will run as well so that you can test with it in development. If you do not want JEI in your development runtime, just remove the `runtime` line.
+The example script only compiles against the API, which is very stable. When you run your mod (runtime), the full JEI will run as well so that you can still test with it in development.
 
 If you make the mistake of compiling against the regular mod jar and then use classes from JEI that are not in the API, your mod could break any time JEI updates. 
 
