@@ -34,9 +34,9 @@ mc_version=1.10.2
 jei_version=3.13.0.330
 ```
 
-
 # Rerun the Gradle Commands
-e.g. gradlew setupDecompWorkspace and gradlew eclipse
+e.g. `gradlew setupDecompWorkspace` or `gradlew eclipse`
+Then refresh your project in your IDE.
 
 # Examples of working build.gradle 
 
