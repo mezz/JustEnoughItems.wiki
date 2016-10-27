@@ -1,6 +1,7 @@
 # Ingredients
 
-JEI supports *anything* as an ingredient for recipes, and for displaying in the ingredient list. Yes even that.
+JEI supports *anything* as an ingredient for recipes, and for displaying in the ingredient list.  
+Yes even that.
 
 The VanillaPlugin adds ingredient definitions for `ItemStack` and `FluidStack`.
 
