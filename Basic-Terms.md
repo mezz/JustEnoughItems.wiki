@@ -7,3 +7,6 @@ Recipe
  * Examples: 
    * 9 Coal in a Crafting Table creates a Coal Block.
    * 1 Scoop has a Description "Used to catch bees".
+
+Ingredient List
+ * The big list of Items, Fluids, and [[whatever else|Non-Item-Ingredients]] that's drawn by JEI on the side of the screen.
