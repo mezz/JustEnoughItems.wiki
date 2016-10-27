@@ -20,12 +20,20 @@ dependencies {
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
 
 # Choose a Version
-Manually update these:
 
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.10.2`)  
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e `3.13.0.330`)
 
 For a list of available JEI versions, see [CurseForge](https://minecraft.curseforge.com/projects/just-enough-items-jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
+
+These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
+
+For this example, your `gradle.properties` would look like this:
+```proerties
+mc_version=1.10.2
+jei_version=3.13.0.330
+```
+
 
 # Rerun the Gradle Commands
 e.g. gradlew setupDecompWorkspace and gradlew eclipse
