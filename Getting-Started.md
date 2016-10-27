@@ -6,7 +6,7 @@ Just add the following to your build script (`build.gradle`):
 repositories {
   maven {
     // location of the maven that hosts JEI files
-    url "http://dvs1.progwml6.com/files/maven"
+    url = "http://dvs1.progwml6.com/files/maven"
   }
 }
 
@@ -20,11 +20,15 @@ dependencies {
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
 
 # Choose a Version
+Manually update these:
 
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.10.2`)  
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e `3.13.0.330`)
 
 For a list of available JEI versions, see [CurseForge](https://minecraft.curseforge.com/projects/just-enough-items-jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
+
+# Rerun the Gradle Commands
+e.g. gradlew setupDecompWorkspace and gradlew eclipse
 
 # Examples of working build.gradle 
 
