@@ -1,6 +1,6 @@
 # The Subtype Problem
 
-Items can have unlimited variations by using NBT or capabilities. Not all of those variations are important for recipes. 
+Items can have unlimited variations by using NBT or capabilities. Not all of the extra information is important for recipes, but some of it necessary to tell items apart.   
 >Example: Your mod has a backpack that holds items, so it has a lot of NBT data. It has an upgrade recipe that only cares about the color of the backpack, but not the contents. How can JEI pay attention to the color but ignore the contents?
 
 # The Subtype Solution
