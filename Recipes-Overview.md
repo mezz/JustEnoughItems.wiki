@@ -6,7 +6,7 @@ JEI has built-in handling for recipes from the following classes:
  * `ShapelessOreRecipe`, `ShapelessRecipes`
 * Brewing
  * `VanillaBrewingRecipe`, 
- * `BrewingRecipe`, `BrewingOreRecipe`  
+ * `AbstractBrewingRecipe`, `BrewingRecipe`, `BrewingOreRecipe`  
  * Items that satisfy `PotionHelper.isReagent`
 * Smelting
  * Anything registered in `FurnaceRecipes` 
