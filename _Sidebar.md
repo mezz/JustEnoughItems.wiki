@@ -6,7 +6,7 @@
  * [[Basic Terms|Basic-Terms]]
 2. Item Ingredients
   * [[Adding Items|Adding-Items]]
-  * [[Hiding Items|Hiding-Items]]
+  * [[Hiding Ingredients|Hiding-Ingredients]]
   * [[Item Subtypes|Item-Subtypes]]
 3. [[Recipes Overview|Recipes-Overview]]
   * [[Recipe Categories|Recipe-Categories]]
