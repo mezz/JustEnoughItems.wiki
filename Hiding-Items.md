@@ -1,12 +1,12 @@
-# Hiding Items
+# Hiding Ingredients
 
-To hide items from JEI, you have to first [[create a plugin|Creating-Plugins]].  
+To hide ingredients from JEI, you have to first [[create a plugin|Creating-Plugins]].  
 
 In the `register` method of your plugin, it is passed the `IModRegistry`.  
-From there, you can get the item blacklist:
+From there, you can get the ingredient blacklist:
 ```java
-IItemBlacklist itemBlacklist = modRegistry.getJeiHelpers().getItemBlacklist()
+IIngredientBlacklist blacklist = modRegistry.getJeiHelpers().getIngredientBlacklist()
 ```
-Any item added with `IItemBlacklist.addItemToBlacklist` will not be shown to the player in the item list.  
+Any ingredient added with `IIngredientBlacklist#addIngredientToBlacklist` will not be shown to the player in the ingredient list.  
 
-Blacklisted items will still show up in recipes.
+Blacklisted ingredients will still show up in recipes.
