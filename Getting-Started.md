@@ -17,8 +17,8 @@ repositories {
 }
 
 dependencies {
-  // compile against the JEI API
-  deobfCompile "mezz.jei:jei_${mc_version}:${jei_version}:api"
+  // compile against the JEI API but do not include it at runtime
+  deobfProvided "mezz.jei:jei_${mc_version}:${jei_version}:api"
   // at runtime, use the full JEI jar
   runtime "mezz.jei:jei_${mc_version}:${jei_version}"
 }
