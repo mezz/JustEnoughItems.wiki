@@ -4,7 +4,7 @@ Recipe Click Areas are invisible areas on your GUIs that link to recipe categori
 
 For example, clicking the arrow on a crafting table opens up all the Crafting recipes in JEI:
 
-[[images/show-recipes-area.gif]]
+[[images/show-recipes-area.png]]
 
 # Implementation
 
