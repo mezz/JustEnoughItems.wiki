@@ -30,7 +30,7 @@ dependencies {
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.10.2`)  
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e `3.13.0.330`)
 
-For a list of available JEI versions, see [CurseForge](https://minecraft.curseforge.com/projects/just-enough-items-jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
+For a list of available JEI versions, see [CurseForge](https://minecraft.curseforge.com/projects/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
 
 These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
 
