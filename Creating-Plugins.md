@@ -25,5 +25,3 @@ Plugins are broken into several stages.
  * See the page on [[Recipes Overview|Recipes-Overview]]
 4. `onRuntimeAvailable`
  * Mods that interact directly with JEI at runtime will get an instance of the `IJeiRuntime` here.
-
->Tip: Your plugin can extend `BlankModPlugin`, so it can override only the sections it needs.
