@@ -16,7 +16,7 @@ JEI automatically adds items from the following sources:
 
 # Removing Items
 
-See the section on [[Hiding Items|Hiding-Items]].
+See the section on [[Hiding Ingredients|Hiding-Ingredients]].
 
 # Details
 
