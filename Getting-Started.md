@@ -1,9 +1,8 @@
 # Set up your Gradle build script
-
-## FG2 (Minecraft 1.8 to 1.12.2)
-
 You can integrate and automatically download JEI for your mod project using Gradle.  
 Just add the following to your build script (`build.gradle`):  
+
+## Repositories
 ```gradle
 repositories {
   maven {
@@ -17,7 +16,23 @@ repositories {
     url = "https://modmaven.k-4u.nl"
   }
 }
+```
 
+## Dependencies using FG3 (Minecraft 1.13.2)
+
+```
+```gradle
+dependencies {
+    // compile against the JEI API but do not include it at runtime
+    compileOnly "mezz.jei:jei-${mc_version}:${jei_version}:api"
+    // at runtime, use the full JEI jar
+    runtimeOnly "mezz.jei:jei-${mc_version}:${jei_version}"
+}
+```
+
+## Dependencies using FG2 (Minecraft 1.8 to 1.12.2)
+
+```gradle
 dependencies {
   // compile against the JEI API but do not include it at runtime
   deobfProvided "mezz.jei:jei_${mc_version}:${jei_version}:api"
@@ -27,13 +42,9 @@ dependencies {
 ```
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
 
-### Rerun the Gradle Commands
+### FG2 (Minecraft 1.8 to 1.12.2) Rerun the Gradle Commands
 e.g. `gradlew setupDecompWorkspace` or `gradlew eclipse`
 Then refresh your project in your IDE.
-
-## FG3 (Minecraft 1.13.2)
-
-TBD, there are currently some issues that need to be worked out to support modded dependencies.
 
 # Choose a Version
 
