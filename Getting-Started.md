@@ -20,14 +20,7 @@ repositories {
 
 ## Dependencies using FG3 (Minecraft 1.13.2)
 
-```gradle
-dependencies {
-    // compile against the JEI API but do not include it at runtime
-    compileOnly "mezz.jei:jei-${mc_version}:${jei_version}:api"
-    // at runtime, use the full JEI jar
-    runtimeOnly "mezz.jei:jei-${mc_version}:${jei_version}"
-}
-```
+TBD, waiting on PR: https://github.com/MinecraftForge/ForgeGradle/pull/577
 
 ## Dependencies using FG2 (Minecraft 1.8 to 1.12.2)
 
