@@ -27,6 +27,10 @@ dependencies {
 ```
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
 
+### Rerun the Gradle Commands
+e.g. `gradlew setupDecompWorkspace` or `gradlew eclipse`
+Then refresh your project in your IDE.
+
 ## FG3 (Minecraft 1.13.2)
 
 TBD, there are currently some issues that need to be worked out to support modded dependencies.
@@ -45,10 +49,6 @@ For this example, your `gradle.properties` would look like this:
 mc_version=1.10.2
 jei_version=3.13.0.330
 ```
-
-# Rerun the Gradle Commands
-e.g. `gradlew setupDecompWorkspace` or `gradlew eclipse`
-Then refresh your project in your IDE.
 
 # Examples of working build.gradle 
 
