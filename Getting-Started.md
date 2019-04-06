@@ -20,7 +20,6 @@ repositories {
 
 ## Dependencies using FG3 (Minecraft 1.13.2)
 
-```
 ```gradle
 dependencies {
     // compile against the JEI API but do not include it at runtime
