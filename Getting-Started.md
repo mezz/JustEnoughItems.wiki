@@ -1,5 +1,7 @@
 # Set up your Gradle build script
 
+## FG2 (Minecraft 1.8 to 1.12.2)
+
 You can integrate and automatically download JEI for your mod project using Gradle.  
 Just add the following to your build script (`build.gradle`):  
 ```gradle
@@ -24,6 +26,10 @@ dependencies {
 }
 ```
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
+
+## FG3
+
+TBD, there are currently some issues that need to be worked out to support modded dependencies.
 
 # Choose a Version
 
