@@ -27,7 +27,7 @@ dependencies {
 ```
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
 
-## FG3
+## FG3 (Minecraft 1.13.2)
 
 TBD, there are currently some issues that need to be worked out to support modded dependencies.
 
