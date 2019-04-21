@@ -20,7 +20,6 @@ repositories {
 
 ## Dependencies using FG3 (Minecraft 1.13.2)
 
-TBD, waiting on PR: https://github.com/MinecraftForge/ForgeGradle/pull/577
 ```gradle
 dependencies {
   /* minecraft dependency is here */
