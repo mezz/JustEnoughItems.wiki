@@ -18,7 +18,7 @@ repositories {
 }
 ```
 
-## Dependencies using FG3 (Minecraft 1.13.2)
+## Dependencies using FG3 (Minecraft 1.13.2+)
 
 ```gradle
 dependencies {
