@@ -1,6 +1,6 @@
 # Recipe Wrappers
 
-A recipe wrapper takes a recipe an "wraps" it, and exposes properties that JEI needs in order to understand the recipe.
+A recipe wrapper takes a recipe and "wraps" it, and exposes properties that JEI needs in order to understand the recipe.
 
 ## Responsibilities of a recipe wrapper:
 
