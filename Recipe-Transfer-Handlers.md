@@ -10,7 +10,7 @@ For all handlers, you need to first [[create a plugin|Creating-Plugins]].
 From there you are passed the `IModRegistry` in your plugin's `register` method.
 Then you can get the `IRecipeTransferRegistry`:
 ```java
-IRecipeTransferRegistry recipeTranferRegistry = modRegistry.getRecipeTransferRegistry()
+IRecipeTransferRegistry recipeTransferRegistry = modRegistry.getRecipeTransferRegistry()
 ```
 
 ## Basic Handlers
