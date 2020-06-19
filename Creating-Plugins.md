@@ -1,7 +1,7 @@
 # Creating a JEI Plugin
 Now that you're done with gradle in [[Getting Started|Getting-Started]], it's time to create your plugin.
 
-JEI plugins implement the `IModPlugin` and are annotated with `@JEIPlugin`.  
+JEI plugins implement the `IModPlugin` and are annotated with `@JeiPlugin` .  
 JEI uses the annotation to find your mod plugin class, and then creates an instance at runtime.
 
 # Annotation Loading
