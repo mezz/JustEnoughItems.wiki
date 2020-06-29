@@ -25,9 +25,9 @@ dependencies {
   /* minecraft dependency is here */
 
   // compile against the JEI API but do not include it at runtime
-  compileOnly fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}:api")
+  compileOnly fg.deobf("mezz.jei:jei_${mc_version}:${jei_version}:api")
   // at runtime, use the full JEI jar
-  runtimeOnly fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}")
+  runtimeOnly fg.deobf("mezz.jei:jei_${mc_version}:${jei_version}")
 }
 ```
 
