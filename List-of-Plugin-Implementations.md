@@ -13,3 +13,5 @@ Thankfully there are many implementations, here are some to take a look at:
  * [Mantle](https://github.com/SlimeKnights/Mantle/blob/master/src/main/java/slimeknights/mantle/util/JeiPlugin.java)
  * [Refined Storage](https://github.com/raoulvdberge/refinedstorage/tree/mc1.12/src/main/java/com/raoulvdberge/refinedstorage/integration/jei)
  * [RFTools](https://github.com/McJtyMods/RFTools/tree/1.12/src/main/java/mcjty/rftools/jei)
+ * [Caged Mobs](https://github.com/Corgam/CagedMobs/tree/master/src/main/java/com/corgam/cagedmobs/addons/jei)
+
