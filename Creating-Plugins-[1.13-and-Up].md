@@ -15,11 +15,11 @@ Plugins are broken into many stages, each with a specific purpose.
 
 1. `registerItemSubtypes`
  * This is where plugins tell JEI how to handle items that have subtypes that depend on NBT or capabilities instead of meta.     
- * See the page on [[Item Subtypes|Item-Subtypes]].
+ * See the page on [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5B1.13-and-Up%5D).
 2. `registerIngredients`
  * This is an advanced section where plugins tell JEI about ingredients. 
  * The Vanilla plugin registers `ItemStack` and `FluidStack` as ingredients here. 
- * Just about anything can be an ingredient. To add your own, see [[Non-Item Ingredients|Non-Item-Ingredients]].
+ * Just about anything can be an ingredient. To add your own, see [[Non-Item Ingredients|Non-Item-Ingredients]] (WARNING, link not for 1.13 and up!).
 3. `registerCategories`
  * This is where plugins tell JEI about custom recipe categories.
  * The Vanilla plugin uses this to register all of the Vanilla crafting categories (regular crafting, smelting, etc.)
