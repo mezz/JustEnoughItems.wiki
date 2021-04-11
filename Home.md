@@ -4,3 +4,5 @@ Reference this wiki for overall direction, and use the JavaDocs in the API for d
 
 * To begin your project, see the [[Getting Started|Getting-Started]] section.  
 * Once you've done that, [[create your plugin|Creating-Plugins]] and take a look to the sidebar to learn more.
+
+**[WIP]**: If you are using 1.13 or later, use the 1.13+ versions of each page.
