@@ -1,8 +1,6 @@
 # Welcome to the JEI developer wiki!
-This wiki aims to give a high-level view of JEI and what it takes to create integration for your mod.  
+This wiki aims to give a high-level view of JEI and what it takes to create integration for your mod. The wiki itself is divided into two sections, the 1.12 section for integrating with JEI in Minecraft 1.12.x, and the 1.13 and Up section for integrating with JEI for Minecraft versions 1.13.x-1.16.x.
 Reference this wiki for overall direction, and use the JavaDocs in the API for details.
 
-* To begin your project, see the [[Getting Started|Getting-Started]] section.  
-* Once you've done that, [[create your plugin|Creating-Plugins]] and take a look to the sidebar to learn more.
-
-**[WIP]**: If you are using 1.13 or later, use the 1.13+ versions of each page.
+* To begin your project, see the [[Getting Started 1.12|Getting-Started]]/[Getting Started 1.13 and Up](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-and-Up%5D) section.  
+* Once you've done that, [[create your plugin 1.12|Creating-Plugins]]/[create your plugin 1.13 and up](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-and-Up%5D) and take a look to the sidebar to learn more.
