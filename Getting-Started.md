@@ -18,20 +18,7 @@ repositories {
 }
 ```
 
-## Dependencies using FG3 (Minecraft 1.13.2+)
-
-```gradle
-dependencies {
-  /* minecraft dependency is here */
-
-  // compile against the JEI API but do not include it at runtime
-  compileOnly fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}:api")
-  // at runtime, use the full JEI jar
-  runtimeOnly fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}")
-}
-```
-
-## Dependencies using FG2 (Minecraft 1.8 to 1.12.2)
+## Dependencies using FG2
 
 ```gradle
 dependencies {
@@ -43,7 +30,7 @@ dependencies {
 ```
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
 
-### FG2 (Minecraft 1.8 to 1.12.2) Rerun the Gradle Commands
+### Rerun the Gradle Commands
 e.g. `gradlew setupDecompWorkspace` or `gradlew eclipse`
 Then refresh your project in your IDE.
 
