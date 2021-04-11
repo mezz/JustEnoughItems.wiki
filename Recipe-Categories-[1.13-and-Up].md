@@ -22,3 +22,7 @@ Create a new class, which `implements` `IRecipeCategory<YourRecipeClass>`. The i
 
 
 It may be best to take a look at `IRecipeCategory` if any of this seems confusing. You can find that interface [here](https://github.com/mezz/JustEnoughItems/blob/1.16/src/api/java/mezz/jei/api/recipe/category/IRecipeCategory.java)
+
+# Registering Your Category
+
+Once you have a finished recipe category, it's pretty simple to register! Make sure you've [created a JEI plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-and-Up%5D), then inside of `registerCategories`, call `IRecipeCategoryRegistration.addRecipeCategory(new YourModCategory())`.
