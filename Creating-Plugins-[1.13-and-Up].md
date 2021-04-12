@@ -11,7 +11,7 @@ The plugin code will only get called when JEI is there, so it will never crash f
 
 # Implementation
 
-Plugins are broken into many stages, each with a specific purpose.
+Plugins are broken into many stages, each with a specific purpose. Although there are many stages to a JEI plugin, not all of them are necessarily needed for your plugin!
 
 1. `registerItemSubtypes`
  * This is where plugins tell JEI how to handle items that have subtypes that depend on NBT or capabilities instead of meta.     
