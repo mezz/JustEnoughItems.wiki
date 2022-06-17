@@ -4,7 +4,7 @@ Reference this wiki for overall direction, and use the JavaDocs in the API for d
 
 * To begin your project, see the section for
   * [[Getting Started 1.12|Getting-Started]] or
-  * [Getting Started 1.13 and Up](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-and-Up%5D) 
+  * [Getting Started 1.13 to 1.18.2](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-and-Up%5D) 
 
 
 * Once you've done that, 
