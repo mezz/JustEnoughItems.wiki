@@ -1,10 +1,26 @@
 # Creating a JEI Plugin
 Now that you're done with gradle in [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-and-Up%5D), it's time to create your plugin.
 
-JEI plugins implement the `IModPlugin` and are annotated with `@JeiPlugin` .  
-JEI uses the annotation to find your mod plugin class, and then creates an instance at runtime.
+JEI plugins implement the `IModPlugin` and are annotated with `@JeiPlugin`.  
 
-# Annotation Loading
+Under Forge, JEI uses the `@JeiPlugin` annotation to find your mod plugin class, and then creates an instance at runtime.
+
+Under Fabric, JEI uses `fabric.mod.json` entrypoints. Add your plugin's location to a "jei_mod_plugin" entrypoint. In this example, three plugins are added:
+```json
+  "entrypoints": {
+    "main": [
+      "mezz.jei.fabric.JustEnoughItems"
+    ],
+    "client": [
+      "mezz.jei.fabric.JustEnoughItemsClient"
+    ],
+    "jei_mod_plugin": [
+      "mezz.jei.common.plugins.vanilla.VanillaPlugin",
+      "mezz.jei.common.plugins.jei.JeiInternalPlugin",
+      "mezz.jei.common.plugins.debug.JeiDebugPlugin"
+    ]
+  },
+```
 
 Loading this way has the advantage that you can keep all references to JEI in your plugin, separate from your other code.  
 The plugin code will only get called when JEI is there, so it will never crash from missing classes.
