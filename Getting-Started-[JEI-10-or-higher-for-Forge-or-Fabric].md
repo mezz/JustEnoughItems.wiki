@@ -51,7 +51,7 @@ dependencies {
 # Choose a Version
 
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.19`)  
-`${jei_version}` gets replaced by the version of JEI you want to use (i.e `10.0.0.203`)
+`${jei_version}` gets replaced by the version of JEI you want to use (i.e `11.0.0.206`)
 
 For a list of available JEI versions, see [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
 
@@ -60,7 +60,7 @@ These properties can be set in a file named `gradle.properties`, placed in the s
 For this example, your `gradle.properties` would look like this:
 ```proerties
 mc_version=1.19
-jei_version=10.0.0.203
+jei_version=11.0.0.206
 ```
 
 # Why compile against the API?
