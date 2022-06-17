@@ -24,7 +24,8 @@
 
 ### 1.13 and Up
 1. Setup
-  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-and-Up%5D)
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-to-1.18.2%5D)
+  * [Getting Started on JEI 10+](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-and-Up%5D)
   * [Basic Terms](https://github.com/mezz/JustEnoughItems/wiki/Basic-Terms)
 2. Item Ingredients
