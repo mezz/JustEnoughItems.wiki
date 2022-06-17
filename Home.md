@@ -5,7 +5,7 @@ Reference this wiki for overall direction, and use the JavaDocs in the API for d
 * To begin your project, see the section for
   * [[Getting Started 1.12|Getting-Started]] or
   * [Getting Started 1.13 to 1.18.2](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-to-1.18.2%5D) 
-
+  * [Getting Started on JEI 10+](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D)
 
 * Once you've done that, 
   * [[create your plugin 1.12|Creating-Plugins]] or
