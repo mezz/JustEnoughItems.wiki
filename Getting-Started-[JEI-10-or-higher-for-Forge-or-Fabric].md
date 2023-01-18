@@ -6,9 +6,14 @@ Just add the following to your build script (`build.gradle`):
 ```gradle
 repositories {
   maven {
-    // location of the maven that hosts JEI files
-    name = "Progwml6 maven"
+    // location of the maven that hosts JEI files before January 2023
+    name = "Progwml6's maven"
     url = "https://dvs1.progwml6.com/files/maven/"
+  }
+  maven {
+    // location of the maven that hosts JEI files since January 2023
+    name = "Jared's maven"
+    url = "https://maven.blamejared.com/mezz/jei/"
   }
   maven {
     // location of a maven mirror for JEI files, as a fallback
