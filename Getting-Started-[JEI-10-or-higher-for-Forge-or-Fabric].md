@@ -13,7 +13,7 @@ repositories {
   maven {
     // location of the maven that hosts JEI files since January 2023
     name = "Jared's maven"
-    url = "https://maven.blamejared.com/mezz/jei/"
+    url = "https://maven.blamejared.com/"
   }
   maven {
     // location of a maven mirror for JEI files, as a fallback
