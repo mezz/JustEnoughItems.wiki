@@ -9,7 +9,7 @@ Create a new class, which `implements` `IRecipeCategory<YourRecipeClass>`. The i
 # Functions to Implement
 
 * (REQUIRED) getUid() - Returns a `ResourceLocation` that represents the category. Returning something along the lines of `new ResourceLocations("yourmodid", "yourcraftingsystem")` will generally do the trick here.
-* (REQURIED) getRecipeClass() - Returns the class of the recipe that your category uses. `return YourRecipeClass.class` is what you'll want to use here, assuming `YourRecipeClass` is indeed the name of your recipe class.
+* (REQUIRED) getRecipeClass() - Returns the class of the recipe that your category uses. `return YourRecipeClass.class` is what you'll want to use here, assuming `YourRecipeClass` is indeed the name of your recipe class.
 * (REQUIRED) getTitle() - Returns the title used for your category. For example, all anvil recipes use the title "Anvil" here.
 * (REQUIRED) getBackground() - Returns the background used for your category. The `IGuiHelper` has methods that can help manipulate the image used for this.
 * (REQUIRED) getIcon() - Returns the icon used for your category. For example, anvil recipes return the item representation of an anvil here. To do this easily, you can use `IGuiHelper.createDrawableIngredient(new ItemStack(YourItem))`.
