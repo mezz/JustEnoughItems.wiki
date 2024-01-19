@@ -46,7 +46,7 @@ dependencies {
 }
 ```
 
-## Dependencies for Fabric Loom (for Fabric)
+## Dependencies for Loom (for Fabric)
 
 ```gradle
 dependencies {
