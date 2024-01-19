@@ -65,7 +65,7 @@ dependencies {
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.20.4`)  
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e `17.0.0.30`)
 
-For a list of available JEI versions, see [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
+For a list of available JEI versions, see [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei/files) or [the maven listing](https://maven.blamejared.com/mezz/jei/).
 
 These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
 
