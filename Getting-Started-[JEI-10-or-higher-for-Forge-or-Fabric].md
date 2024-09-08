@@ -30,7 +30,6 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  compileOnly(fg.deobf("mezz.jei:jei-${mc_version}-common-api:${jei_version}"))
   compileOnly(fg.deobf("mezz.jei:jei-${mc_version}-forge-api:${jei_version}"))
   // at runtime, use the full JEI jar for Forge
   runtimeOnly(fg.deobf("mezz.jei:jei-${mc_version}-forge:${jei_version}"))
@@ -44,7 +43,6 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  modCompileOnlyApi("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   modCompileOnlyApi("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
   // at runtime, use the full JEI jar for Fabric
   modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
