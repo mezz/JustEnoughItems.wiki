@@ -51,7 +51,7 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  modCompileOnlyApi("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
+  modCompileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
   // at runtime, use the full JEI jar for Fabric
   modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
 }
