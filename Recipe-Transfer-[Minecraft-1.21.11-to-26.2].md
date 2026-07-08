@@ -84,18 +84,18 @@ Use `IRecipeTransferHandlerHelper#createBasicRecipeTransferInfo` and `createUnre
 For example, a machine may need a packet that switches the machine to the right tab, screen, or recipe mode before JEI moves items into the slots.
 
 ```java
-public final class TmMachineTransferHandler implements IRecipeTransferHandler<TmMachineMenu, TmRecipe> {
+public final class TabbedMachineTransferHandler implements IRecipeTransferHandler<TabbedMachineMenu, MachineRecipe> {
   private final IRecipeTransferHandlerHelper transferHelper;
-  private final IRecipeTransferHandler<TmMachineMenu, TmRecipe> basicTransferHandler;
+  private final IRecipeTransferHandler<TabbedMachineMenu, MachineRecipe> basicTransferHandler;
 
-  public TmMachineTransferHandler(IRecipeTransferHandlerHelper transferHelper) {
+  public TabbedMachineTransferHandler(IRecipeTransferHandlerHelper transferHelper) {
     this.transferHelper = transferHelper;
 
-    IRecipeTransferInfo<TmMachineMenu, TmRecipe> transferInfo =
+    IRecipeTransferInfo<TabbedMachineMenu, MachineRecipe> transferInfo =
       transferHelper.createBasicRecipeTransferInfo(
-        TmMachineMenu.class,
-        ModMenus.TM_MACHINE.get(),
-        ExampleJeiPlugin.TM_MACHINE,
+        TabbedMachineMenu.class,
+        ModMenus.TABBED_MACHINE.get(),
+        ExampleJeiPlugin.TABBED_MACHINE,
         0,
         2,
         3,
@@ -106,25 +106,25 @@ public final class TmMachineTransferHandler implements IRecipeTransferHandler<Tm
   }
 
   @Override
-  public Class<? extends TmMachineMenu> getContainerClass() {
-    return TmMachineMenu.class;
+  public Class<? extends TabbedMachineMenu> getContainerClass() {
+    return TabbedMachineMenu.class;
   }
 
   @Override
-  public Optional<MenuType<TmMachineMenu>> getMenuType() {
-    return Optional.of(ModMenus.TM_MACHINE.get());
+  public Optional<MenuType<TabbedMachineMenu>> getMenuType() {
+    return Optional.of(ModMenus.TABBED_MACHINE.get());
   }
 
   @Override
-  public IRecipeType<TmRecipe> getRecipeType() {
-    return ExampleJeiPlugin.TM_MACHINE;
+  public IRecipeType<MachineRecipe> getRecipeType() {
+    return ExampleJeiPlugin.TABBED_MACHINE;
   }
 
   @Override
   @Nullable
   public IRecipeTransferError transferRecipe(
-    TmMachineMenu menu,
-    TmRecipe recipe,
+    TabbedMachineMenu menu,
+    MachineRecipe recipe,
     IRecipeSlotsView recipeSlots,
     Player player,
     boolean maxTransfer,
@@ -152,7 +152,7 @@ public final class TmMachineTransferHandler implements IRecipeTransferHandler<Tm
       return null;
     }
 
-    ExamplePackets.sendToServer(new SelectTmMachinePagePacket(menu.containerId, recipe.page()));
+    ExamplePackets.sendToServer(new SelectRecipeTabPacket(menu.containerId, recipe.tabId()));
 
     return basicTransferHandler.transferRecipe(
       menu,
@@ -170,8 +170,8 @@ Register only the wrapping handler:
 
 ```java
 registration.addRecipeTransferHandler(
-  new TmMachineTransferHandler(registration.getTransferHelper()),
-  ExampleJeiPlugin.TM_MACHINE
+  new TabbedMachineTransferHandler(registration.getTransferHelper()),
+  ExampleJeiPlugin.TABBED_MACHINE
 );
 ```
 
