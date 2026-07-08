@@ -1,6 +1,6 @@
 # Recipe Categories
 
-This page is for Minecraft 26.x. Use the older recipe category page for older Minecraft versions.
+This page is for Minecraft 1.21.11, 26.1.2, and 26.2. Use the older recipe category page for Minecraft 1.13 to 1.18.2.
 
 A recipe category defines how a recipe type is displayed in JEI. It provides the title, tab icon, layout size, ingredient slots, and any extra widgets or drawing.
 
@@ -54,7 +54,7 @@ Returns the title drawn at the top of the recipe page.
 
 `getWidth` and `getHeight`
 
-Return the size of recipe layouts in this category. In Minecraft 26.x, categories do not use the old `getBackground` method.
+Return the size of recipe layouts in this category. In these Minecraft versions, categories do not use the old `getBackground` method.
 
 `getIcon`
 

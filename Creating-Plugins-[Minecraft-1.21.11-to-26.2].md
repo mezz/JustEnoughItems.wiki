@@ -1,6 +1,6 @@
 # Creating a JEI Plugin
 
-This page is for Minecraft 26.x. Use the older plugin page for older Minecraft versions.
+This page is for Minecraft 1.21.11, 26.1.2, and 26.2. Use the older plugin page for Minecraft 1.13 to 1.18.2.
 
 JEI plugins implement `IModPlugin`. Keep all direct JEI API references inside your plugin or other code that is only loaded when JEI is present.
 
@@ -115,4 +115,4 @@ Clear cached runtime references after the player quits or logs out of a world.
 
 Access JEI's config manager early through `IJeiConfigManager`.
 
-Use the API Javadocs for exact method signatures on your target Minecraft 26.x version.
+Use the API Javadocs for exact method signatures on your target Minecraft version.

@@ -1,4 +1,6 @@
 # Set up your Gradle build script
+Version note: this page covers Minecraft 1.18.2 to 1.20.2 for Forge and Fabric. In the current README, the supported Minecraft versions in this setup family are 1.18.2, 1.19.2, and 1.20.1.
+
 You can integrate and automatically download JEI for your mod project using Gradle.  
 Just add the following to your build script (`build.gradle`):  
 
@@ -51,17 +53,17 @@ dependencies {
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.19`)  
-`${jei_version}` gets replaced by the version of JEI you want to use (i.e `11.0.0.206`)
+`${mc_version}` gets replaced by the Minecraft version you are targeting in this range. (i.e. `1.19.2` or `1.20.1`)  
+`${jei_version}` gets replaced by the matching version of JEI you want to use.
 
 For a list of available JEI versions, see [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
 
 These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
 
 For this example, your `gradle.properties` would look like this:
-```proerties
-mc_version=1.19
-jei_version=11.0.0.206
+```properties
+mc_version=1.20.1
+jei_version=<matching JEI version>
 ```
 
 # Why compile against the API?

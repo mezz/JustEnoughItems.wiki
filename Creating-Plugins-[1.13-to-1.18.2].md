@@ -1,7 +1,7 @@
 # Creating a JEI Plugin
-Version note: this page covers older 1.13+ Minecraft versions. For Minecraft 26.x, use [Creating Plugins for Minecraft 26.x](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-26.x%5D).
+Version note: this page covers Minecraft 1.13 to 1.18.2. For Minecraft 1.21.11, 26.1.2, and 26.2, use [Creating Plugins for Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21.11-to-26.2%5D).
 
-Now that you're done with gradle in [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D), it's time to create your plugin.
+Now that you're done with gradle in [Getting Started for Minecraft 1.13 to 1.18.1](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-to-1.18.1%5D) or [Getting Started for Minecraft 1.18.2 to 1.20.2](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.2%5D), it's time to create your plugin.
 
 JEI plugins implement the `IModPlugin` and are annotated with `@JeiPlugin`.  
 
@@ -33,11 +33,11 @@ Plugins are broken into many stages, each with a specific purpose. Although ther
 
 1. `registerItemSubtypes`
  * This is where plugins tell JEI how to handle items that have subtypes that depend on NBT or capabilities instead of meta.     
- * See the page on [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5B1.13-and-Up%5D).
+ * See the page on [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5B1.13-to-1.18.2%5D).
 2. `registerIngredients`
  * This is an advanced section where plugins tell JEI about ingredients. 
  * The Vanilla plugin registers `ItemStack` and `FluidStack` as ingredients here. 
- * Just about anything can be an ingredient. To add your own, see [[Non-Item Ingredients|Non-Item-Ingredients]] (WARNING, link not for 1.13 and up!).
+ * Just about anything can be an ingredient. Non-item ingredient setup is not covered by this Minecraft 1.13 to 1.18.2 page.
 3. `registerCategories`
  * This is where plugins tell JEI about custom recipe categories.
  * The Vanilla plugin uses this to register all of the Vanilla crafting categories (regular crafting, smelting, etc.)

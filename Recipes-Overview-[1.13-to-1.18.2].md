@@ -1,5 +1,5 @@
 # Vanilla Recipes
-Version note: this page covers older 1.13+ Minecraft versions. For Minecraft 26.x, use [Recipes Overview for Minecraft 26.x](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-26.x%5D).
+Version note: this page covers Minecraft 1.13 to 1.18.2. For Minecraft 1.21.11, 26.1.2, and 26.2, use [Recipes Overview for Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.21.11-to-26.2%5D).
 
 JEI has built-in recipes for nearly everything related to crafting. This includes:
 
@@ -14,9 +14,9 @@ If the recipe you are adding is listed above, it is implemented in JEI as the Va
 
 # Modded Recipes
 
-At this point, if you haven't already, you'll want to [create a plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-and-Up%5D). Afterwards, you'll need to:
+At this point, if you haven't already, you'll want to [create a plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-to-1.18.2%5D). Afterwards, you'll need to:
 
-1. (REQUIRED) [Create a recipe category](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5B1.13-and-Up%5D). Examples of categories already in Vanilla include "crafting", "cooking", etc. If you're using another mod's recipe category, this is not required.
+1. (REQUIRED) [Create a recipe category](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5B1.13-to-1.18.2%5D). Examples of categories already in Vanilla include "crafting", "cooking", etc. If you're using another mod's recipe category, this is not required.
 2. (PRACTICALLY REQUIRED) Register your recipes with the recipe category. This way, JEI knows that your mod's recipes are part of the category you're creating. This can be done in the `registerRecipes` function of your plugin, calling `IRecipeRegistration.addRecipes(RECIPE_LIST, KEY)`. In this scenario, `RECIPE_LIST` is a Java `Collection` with all of the recipes in it, while `KEY` is the same `ResourceLocation` as you return from your recipe category's `getUid()` function.
 3. (OPTIONAL) Register a catalyst or catalysts for the recipe category. This way, JEI knows what to display as the block/item used for the crafting category (ie. Crafting tables for crafting, furnace for cooking, etc.). This can be done in your recipe's `registerRecipeCatalysts` function, calling `IRecipeCatalystRegistration.addRecipeCatalyst(ItemStack, KEY)`. `ItemStack` is an `ItemStack` of the item you want to be the catalyst, while `KEY` is the same key from step 2.
 4. (OPTIONAL) Register a transfer handler for the recipe category. This way, the + button in JEI will transfer items properly. This can be done using the `IRecipeTransferRegistration.addRecipeTransferHandler()` function.

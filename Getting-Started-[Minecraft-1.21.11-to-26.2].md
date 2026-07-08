@@ -1,6 +1,6 @@
 # Set up your Gradle build script
 
-This page is for Minecraft 26.x. The current JEI source tree has separate common, NeoForge, and Fabric API artifacts.
+This page is for Minecraft 1.21.11, 26.1.2, and 26.2. These versions share separate common, NeoForge, and Fabric API artifacts.
 
 Use the older getting started pages for older Minecraft and JEI versions.
 
@@ -51,7 +51,7 @@ dependencies {
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the Minecraft version you are targeting. For this page, use a Minecraft 26.x version such as `26.2`.
+`${mc_version}` gets replaced by the Minecraft version you are targeting. For this page, use `1.21.11`, `26.1.2`, or `26.2`.
 
 `${jei_version}` gets replaced by the JEI version you want to use. Use a JEI version that was published for your exact Minecraft version.
 
