@@ -1,7 +1,8 @@
 > [!NOTE]
-> **Version note:** This page covers the plugin shape for Minecraft 1.21, 1.21.1, 1.21.11, 26.1.2, and 26.2. Use the API Javadocs for exact class names on the version you target.
+> **Version note:** This page covers the plugin shape for Minecraft 1.21.11, 26.1.2, and 26.2.
 >
 > Other plugin pages:
+> - Minecraft 1.21 and 1.21.1: [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21-and-1.21.1%5D)
 > - Minecraft 1.12.2: [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins)
 > - Minecraft 1.16.5, 1.18.2, 1.19.2, and 1.20.1: [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.16.5-to-1.18.2%5D)
 
