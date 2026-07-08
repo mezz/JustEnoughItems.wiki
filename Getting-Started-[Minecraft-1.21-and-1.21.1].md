@@ -61,7 +61,7 @@ dependencies {
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the Minecraft version you are targeting on this page. (i.e. `1.21` or `1.21.1`)  
+`${mc_version}` gets replaced by the Minecraft version you are targeting on this page. (i.e. `1.21` or `1.21.1`)
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e. `19.5.0.59`)
 
 For a list of available JEI versions, see the badges below or click any one of them to be take to [the maven listing](https://maven.blamejared.com/mezz/jei/).

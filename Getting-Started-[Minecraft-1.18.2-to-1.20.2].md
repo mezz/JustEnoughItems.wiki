@@ -53,7 +53,7 @@ dependencies {
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the Minecraft version you are targeting in this range. (i.e. `1.19.2` or `1.20.1`)  
+`${mc_version}` gets replaced by the Minecraft version you are targeting in this range. (i.e. `1.19.2` or `1.20.1`)
 `${jei_version}` gets replaced by the matching version of JEI you want to use.
 
 For a list of available JEI versions, see [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
