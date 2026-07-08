@@ -74,9 +74,113 @@ Your `IRecipeTransferInfo` should return:
 
 Return a user-facing error from `getHandlingError` when `canHandle` is false and the player should see why the transfer is unavailable.
 
+# Basic Transfer Plus Extra Behavior
+
+Use `IRecipeTransferHandlerHelper#createBasicRecipeTransferInfo` and `createUnregisteredRecipeTransferHandler` when your menu still uses normal slots, but you need to do something extra during transfer.
+
+For example, a machine may need a packet that switches the machine to the right tab, screen, or recipe mode before JEI moves items into the slots.
+
+```java
+public final class TmMachineTransferHandler implements IRecipeTransferHandler<TmMachineMenu, TmRecipe> {
+  private final IRecipeTransferHandlerHelper transferHelper;
+  private final IRecipeTransferHandler<TmMachineMenu, TmRecipe> basicTransferHandler;
+
+  public TmMachineTransferHandler(IRecipeTransferHandlerHelper transferHelper) {
+    this.transferHelper = transferHelper;
+
+    IRecipeTransferInfo<TmMachineMenu, TmRecipe> transferInfo =
+      transferHelper.createBasicRecipeTransferInfo(
+        TmMachineMenu.class,
+        ModMenus.TM_MACHINE.get(),
+        ExampleJeiPlugin.TM_MACHINE,
+        0,
+        2,
+        3,
+        36
+      );
+
+    this.basicTransferHandler = transferHelper.createUnregisteredRecipeTransferHandler(transferInfo);
+  }
+
+  @Override
+  public Class<? extends TmMachineMenu> getContainerClass() {
+    return TmMachineMenu.class;
+  }
+
+  @Override
+  public Optional<MenuType<TmMachineMenu>> getMenuType() {
+    return Optional.of(ModMenus.TM_MACHINE.get());
+  }
+
+  @Override
+  public IRecipeType<TmRecipe> getRecipeType() {
+    return ExampleJeiPlugin.TM_MACHINE;
+  }
+
+  @Override
+  public IRecipeTransferError transferRecipe(
+    TmMachineMenu menu,
+    TmRecipe recipe,
+    IRecipeSlotsView recipeSlots,
+    Player player,
+    boolean maxTransfer,
+    boolean doTransfer
+  ) {
+    if (!menu.canUseRecipe(recipe)) {
+      return transferHelper.createUserErrorWithTooltip(
+        Component.translatable("jei.examplemod.transfer.locked")
+      );
+    }
+
+    IRecipeTransferError error = basicTransferHandler.transferRecipe(
+      menu,
+      recipe,
+      recipeSlots,
+      player,
+      maxTransfer,
+      false
+    );
+    if (error != null) {
+      return error;
+    }
+
+    if (!doTransfer) {
+      return null;
+    }
+
+    ExamplePackets.sendToServer(new SelectTmMachinePagePacket(menu.containerId, recipe.page()));
+
+    return basicTransferHandler.transferRecipe(
+      menu,
+      recipe,
+      recipeSlots,
+      player,
+      maxTransfer,
+      true
+    );
+  }
+}
+```
+
+Register only the wrapping handler:
+
+```java
+registration.addRecipeTransferHandler(
+  new TmMachineTransferHandler(registration.getTransferHelper()),
+  ExampleJeiPlugin.TM_MACHINE
+);
+```
+
+The important details are:
+
+- The basic handler is unregistered. It is only called by your wrapper, so JEI does not run two handlers for the same transfer.
+- The first call uses `doTransfer = false` to check for missing ingredients and normal JEI transfer errors before sending extra packets.
+- Extra packets or menu changes happen only when `doTransfer` is true.
+- If your extra behavior must happen after JEI moves the items, call the basic handler with the real `doTransfer` value first, then send your packet only when it returns `null`.
+
 # Full Control
 
-Use `IRecipeTransferHandler` only when the default slot-based movement does not match your menu. Examples include encoded patterns, virtual inventories, security checks, or multi-step server packets.
+Use a fully custom `IRecipeTransferHandler` only when the default slot-based movement does not match your menu. Examples include encoded patterns, virtual inventories, security checks, or transfer logic that cannot be expressed as recipe slots plus player inventory slots.
 
 ```java
 public final class CrusherTransferHandler implements IRecipeTransferHandler<CrusherMenu, CrusherRecipe> {
@@ -134,7 +238,7 @@ registration.addRecipeTransferHandler(
 );
 ```
 
-Use `IRecipeTransferRegistration#getTransferHelper` to create standard errors and to reuse JEI's basic transfer logic when you only need to add a small check.
+Use `IRecipeTransferRegistration#getTransferHelper` to create standard errors. If you only need a small check or packet around JEI's normal item movement, use the wrapper pattern above instead of reimplementing transfer logic.
 
 # Client And Server Support
 
