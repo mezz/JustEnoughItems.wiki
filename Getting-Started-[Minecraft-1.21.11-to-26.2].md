@@ -65,7 +65,7 @@ For example:
 
 ```properties
 mc_version=26.2
-jei_version=30.7.0
+jei_version=30.7.0.41
 ```
 
 # Why compile against the API?
