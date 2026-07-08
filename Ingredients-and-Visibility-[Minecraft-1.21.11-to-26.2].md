@@ -95,13 +95,18 @@ Use `registerIngredientAliases` to add words that help players find ingredients.
 ```java
 @Override
 public void registerIngredientAliases(IIngredientAliasRegistration registration) {
-  registration.addAlias(ModItems.ALLOY_DUST.asItem(), "blend");
-  registration.addAliases(ModItems.WRENCH.asItem(), List.of("spanner", "tool"));
-  registration.addAlias(ModFluids.STEAM, "vapor");
+  registration.addAlias(ModItems.ALLOY_DUST.asItem().getDefaultInstance(), "blend");
+  registration.addAliases(
+    VanillaTypes.ITEM_STACK,
+    ModItems.WRENCH.asItem().getDefaultInstance(),
+    List.of("spanner", "tool")
+  );
 }
 ```
 
 Aliases may be literal search terms or translation keys. JEI skips this registration if the player disables search aliases in JEI's config.
+
+For platform fluids or custom ingredient types, use the typed overloads with the ingredient type and ingredient instance.
 
 # Item Descriptions
 
