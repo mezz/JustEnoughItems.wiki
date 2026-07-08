@@ -46,7 +46,7 @@
 
 ### Minecraft 1.21 and 1.21.1
 1. Setup
-  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-for-Minecraft-1.21-for-NeoForge,-Forge,-or-Fabric%5D)
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
 
 ### Minecraft 1.21.11, 26.1.2, and 26.2
 1. Setup
