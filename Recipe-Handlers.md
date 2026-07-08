@@ -1,4 +1,6 @@
 # Recipe Handlers
+Version note: this page covers Minecraft 1.12.2.
+
 
 A recipe handler is the glue that lets JEI understand one recipe class.
 

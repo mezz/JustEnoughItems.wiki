@@ -1,4 +1,6 @@
 # Ingredients
+Version note: this page covers Minecraft 1.12.2. Other ingredient pages: [Minecraft 1.16.5 and 1.18.2 adding and hiding items](https://github.com/mezz/JustEnoughItems/wiki/Adding-and-Hiding-Items-%5BMinecraft-1.16.5-to-1.18.2%5D), [Minecraft 1.21.11, 26.1.2, and 26.2 ingredients and visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D).
+
 
 JEI supports *anything* as an ingredient for recipes, and for displaying in the ingredient list.  
 Yes even that.

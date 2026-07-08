@@ -1,4 +1,6 @@
 # Vanilla Recipes
+Version note: this page covers Minecraft 1.12.2. Other recipe overview pages: [Minecraft 1.16.5 and 1.18.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.16.5-to-1.18.2%5D), [Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.21.11-to-26.2%5D).
+
 
 JEI has built-in handling for recipes from the following classes:   
 * Crafting: 
@@ -64,4 +66,4 @@ Other mods should list their usable category UIDs in their own API somewhere.
 
 2. Register your [[Recipe Handler|Recipe-Handlers]] by using `IModRegistry.addRecipeHandlers`. 
 
-3. Add your regular recipes with `IModRegistry.addRecipes`. They will be converted to [[Recipe Wrapper|Recipe-Wrappers]] by your [[Recipe Handler|Recipe-Handlers]] at runtime by a call to `IRecipeHandler.getRecipeWrapper`.  
+3. Add your regular recipes with `IModRegistry.addRecipes`. They will be converted to [[Recipe Wrapper|Recipe-Wrappers]] by your [[Recipe Handler|Recipe-Handlers]] at runtime by a call to `IRecipeHandler.getRecipeWrapper`.

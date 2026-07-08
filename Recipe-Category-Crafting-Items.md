@@ -1,4 +1,6 @@
 # Recipe What?
+Version note: this page covers Minecraft 1.12.2. Other related pages: [Minecraft 1.16.5 and 1.18.2 essential extras](https://github.com/mezz/JustEnoughItems/wiki/Essential-Extras-%5BMinecraft-1.16.5-to-1.18.2%5D).
+
 
 Recipe Category Crafting Items are items that are used for crafting things from a specific [[Recipe Category|Recipe-Categories]].
 

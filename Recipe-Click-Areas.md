@@ -1,4 +1,6 @@
 # Recipe Click Area
+Version note: this page covers Minecraft 1.12.2.
+
 
 Recipe Click Areas are invisible areas on your GUIs that link to recipe categories in JEI.  
 
