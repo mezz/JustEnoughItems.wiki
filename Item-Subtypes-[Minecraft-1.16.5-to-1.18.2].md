@@ -1,5 +1,9 @@
 > [!NOTE]
-> **Version note:** This page covers Minecraft 1.16.5 and 1.18.2. Other item subtype or ingredient pages: [Minecraft 1.12.2 item subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes), [Minecraft 1.21.11, 26.1.2, and 26.2 ingredients and visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D).
+> **Version note:** This page covers item subtypes for Minecraft 1.16.5, 1.18.2, 1.19.2, and 1.20.1. Use the API Javadocs for exact class and method names on the version you target.
+>
+> Other item subtype or ingredient pages:
+> - Minecraft 1.12.2: [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes), [Adding Items](https://github.com/mezz/JustEnoughItems/wiki/Adding-Items), [Hiding Ingredients](https://github.com/mezz/JustEnoughItems/wiki/Hiding-Ingredients)
+> - Minecraft 1.21, 1.21.1, 1.21.11, 26.1.2, and 26.2: [Ingredients and Visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D)
 
 # The Subtype Problem
 Items can have unlimited variations by using NBT or capabilities. Not all of the extra information is important for recipes, but some of it necessary to tell items apart.   

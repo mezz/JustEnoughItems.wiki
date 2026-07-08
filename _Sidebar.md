@@ -65,10 +65,9 @@
 5. Advanced
   * [Non-Item Ingredients](https://github.com/mezz/JustEnoughItems/wiki/Non-Item-Ingredients)
 
-### Minecraft 1.16.5 and 1.18.2
+### Minecraft 1.16.5
 1. Setup
-  * [Getting Started for 1.16.5](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
-  * [Getting Started for 1.18.2](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.16.5-to-1.18.2%5D)
   * [Basic Terms](https://github.com/mezz/JustEnoughItems/wiki/Basic-Terms)
 2. Item Ingredients
