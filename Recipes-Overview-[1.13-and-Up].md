@@ -1,4 +1,5 @@
 # Vanilla Recipes
+Version note: this page covers older 1.13+ Minecraft versions. For Minecraft 26.x, use [Recipes Overview for Minecraft 26.x](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-26.x%5D).
 
 JEI has built-in recipes for nearly everything related to crafting. This includes:
 

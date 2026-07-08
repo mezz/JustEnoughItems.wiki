@@ -22,10 +22,12 @@
 
 [[List of Plugin Implementations|List-of-Plugin-Implementations]]
 
-### 1.13 and Up
+### Older 1.13+ Minecraft Versions
 1. Setup
   * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-to-1.18.2%5D)
   * [Getting Started on JEI 10+](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D)
+  * [Getting Started for 1.20.4](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-for-Minecraft-1.20.4--for-NeoForge,-Forge,-or-Fabric%5D)
+  * [Getting Started for 1.21](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-for-Minecraft-1.21-for-NeoForge,-Forge,-or-Fabric%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-and-Up%5D)
   * [Basic Terms](https://github.com/mezz/JustEnoughItems/wiki/Basic-Terms)
 2. Item Ingredients
@@ -36,3 +38,13 @@
   * [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5B1.13-and-Up%5D)
 4. Other
   * [Essential Extras](https://github.com/mezz/JustEnoughItems/wiki/Essential-Extras-%5B1.13-and-Up%5D)
+
+### Minecraft 26.x
+1. Setup
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.x%5D)
+  * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-26.x%5D)
+2. Ingredients
+  * [Ingredients and Visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-26.x%5D)
+3. Working with Recipes
+  * [Overview/What To Do](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-26.x%5D)
+  * [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-26.x%5D)

@@ -1,4 +1,5 @@
 # Overview
+Version note: this page covers older 1.13+ Minecraft versions. For Minecraft 26.x, use [Ingredients and Visibility for Minecraft 26.x](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-26.x%5D).
 
 JEI automatically adds items automatically from multiple sources, including:
 * Creative Tabs

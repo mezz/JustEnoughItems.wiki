@@ -1,4 +1,5 @@
 # Recipe Categories
+Version note: this page covers older 1.13+ Minecraft versions. For Minecraft 26.x, use [Recipe Categories for Minecraft 26.x](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-26.x%5D).
 
 A recipe category defines everything that's common across entire categories of recipes. These include, but are not limited to: "crafting", "cooking" (for all furnace types), and "brewing".
 

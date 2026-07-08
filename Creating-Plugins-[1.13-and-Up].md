@@ -1,4 +1,6 @@
 # Creating a JEI Plugin
+Version note: this page covers older 1.13+ Minecraft versions. For Minecraft 26.x, use [Creating Plugins for Minecraft 26.x](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-26.x%5D).
+
 Now that you're done with gradle in [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-10-or-higher-for-Forge-or-Fabric%5D), it's time to create your plugin.
 
 JEI plugins implement the `IModPlugin` and are annotated with `@JeiPlugin`.  
