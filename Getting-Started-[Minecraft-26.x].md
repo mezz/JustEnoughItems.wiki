@@ -1,0 +1,73 @@
+# Set up your Gradle build script
+
+This page is for Minecraft 26.x. The current JEI source tree has separate common, NeoForge, and Fabric API artifacts.
+
+Use the older getting started pages for older Minecraft and JEI versions.
+
+## Repositories
+
+```gradle
+repositories {
+  maven {
+    // location of the maven that hosts JEI files since January 2023
+    name = "Jared's maven"
+    url = "https://maven.blamejared.com/"
+  }
+  maven {
+    // location of a maven mirror for JEI files, as a fallback
+    name = "ModMaven"
+    url = "https://modmaven.dev"
+  }
+}
+```
+
+## Dependencies for NeoGradle (for NeoForge)
+
+```gradle
+dependencies {
+  /* other minecraft dependencies are here */
+
+  // compile against the JEI API but do not include it at runtime
+  compileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
+  compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}")
+  // at runtime, use the full JEI jar for NeoForge
+  runtimeOnly("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
+}
+```
+
+## Dependencies for Loom (for Fabric)
+
+```gradle
+dependencies {
+  /* other minecraft dependencies are here */
+
+  // compile against the JEI API but do not include it at runtime
+  modCompileOnlyApi("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
+  modCompileOnlyApi("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
+  // at runtime, use the full JEI jar for Fabric
+  modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
+}
+```
+
+# Choose a Version
+
+`${mc_version}` gets replaced by the Minecraft version you are targeting. For this page, use a Minecraft 26.x version such as `26.2`.
+
+`${jei_version}` gets replaced by the JEI version you want to use. Use a JEI version that was published for your exact Minecraft version.
+
+These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
+
+For example:
+
+```properties
+mc_version=26.2
+jei_version=30.7.0
+```
+
+# Why compile against the API?
+
+The example script only compiles against the API, which is very stable. When you run your mod, the full JEI jar will run as well so that you can test with it in development.
+
+If you compile against the full mod jar and then use classes from JEI that are not in the API, your mod could break any time JEI updates.
+
+If you need a feature that is not in the API, ask on the issue tracker: https://github.com/mezz/JustEnoughItems/issues
