@@ -72,7 +72,10 @@ Your `IRecipeTransferInfo` should return:
 - `getRecipeSlots`
 - `getInventorySlots`
 
-Return a user-facing error from `getHandlingError` when `canHandle` is false and the player should see why the transfer is unavailable.
+Optional methods:
+
+- Override `getHandlingError` when `canHandle` is false and the player should see why the transfer is unavailable.
+- Override `requireCompleteSets` if the transfer should keep going when one input has fewer complete sets than the others.
 
 # Basic Transfer Plus Extra Behavior
 
@@ -118,6 +121,7 @@ public final class TmMachineTransferHandler implements IRecipeTransferHandler<Tm
   }
 
   @Override
+  @Nullable
   public IRecipeTransferError transferRecipe(
     TmMachineMenu menu,
     TmRecipe recipe,
@@ -182,6 +186,8 @@ The important details are:
 
 Use a fully custom `IRecipeTransferHandler` only when the default slot-based movement does not match your menu. Examples include encoded patterns, virtual inventories, security checks, or transfer logic that cannot be expressed as recipe slots plus player inventory slots.
 
+In this example, `sendCustomTransferRecipe` is your packet that handles all server-side item movement.
+
 ```java
 public final class CrusherTransferHandler implements IRecipeTransferHandler<CrusherMenu, CrusherRecipe> {
   private final IRecipeTransferHandlerHelper transferHelper;
@@ -206,6 +212,7 @@ public final class CrusherTransferHandler implements IRecipeTransferHandler<Crus
   }
 
   @Override
+  @Nullable
   public IRecipeTransferError transferRecipe(
     CrusherMenu menu,
     CrusherRecipe recipe,
@@ -221,7 +228,7 @@ public final class CrusherTransferHandler implements IRecipeTransferHandler<Crus
     }
 
     if (doTransfer) {
-      ExamplePackets.sendTransferRecipe(menu.containerId, recipe.id(), maxTransfer);
+      ExamplePackets.sendCustomTransferRecipe(menu.containerId, recipe.id(), maxTransfer);
     }
 
     return null;
