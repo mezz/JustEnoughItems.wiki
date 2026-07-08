@@ -1,6 +1,6 @@
 [[Home]]
 
-### 1.12
+### Minecraft 1.12.2
 1. Setup
  * [[Getting Started|Getting-Started]]
  * [[Create your plugin|Creating-Plugins]]
@@ -22,27 +22,23 @@
 
 [[List of Plugin Implementations|List-of-Plugin-Implementations]]
 
-### Minecraft 1.13 to 1.18.2
+### Minecraft 1.16.5 to 1.18.2
 1. Setup
-  * [Getting Started for 1.13 to 1.18.1](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5B1.13-to-1.18.1%5D)
-  * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-to-1.18.2%5D)
+  * [Getting Started for 1.16.5](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
+  * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.16.5-to-1.18.2%5D)
   * [Basic Terms](https://github.com/mezz/JustEnoughItems/wiki/Basic-Terms)
 2. Item Ingredients
-  * [Adding/Hiding Items](https://github.com/mezz/JustEnoughItems/wiki/Adding-and-Hiding-Items-%5B1.13-to-1.18.2%5D)
-  * [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5B1.13-to-1.18.2%5D)
+  * [Adding/Hiding Items](https://github.com/mezz/JustEnoughItems/wiki/Adding-and-Hiding-Items-%5BMinecraft-1.16.5-to-1.18.2%5D)
+  * [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5BMinecraft-1.16.5-to-1.18.2%5D)
 3. Working with Recipes
-  * [Overview/What To Do](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5B1.13-to-1.18.2%5D)
-  * [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5B1.13-to-1.18.2%5D)
+  * [Overview/What To Do](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.16.5-to-1.18.2%5D)
+  * [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.16.5-to-1.18.2%5D)
 4. Other
-  * [Essential Extras](https://github.com/mezz/JustEnoughItems/wiki/Essential-Extras-%5B1.13-to-1.18.2%5D)
+  * [Essential Extras](https://github.com/mezz/JustEnoughItems/wiki/Essential-Extras-%5BMinecraft-1.16.5-to-1.18.2%5D)
 
-### Minecraft 1.18.2 to 1.20.2
+### Minecraft 1.18.2 to 1.20.1
 1. Setup
-  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.2%5D)
-
-### Minecraft 1.20.4
-1. Setup
-  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BJEI-for-Minecraft-1.20.4--for-NeoForge,-Forge,-or-Fabric%5D)
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
 
 ### Minecraft 1.21 and 1.21.1
 1. Setup

@@ -1,6 +1,6 @@
 # Ingredients and Visibility
 
-This page is for Minecraft 1.21.11, 26.1.2, and 26.2. Use the older ingredient pages for Minecraft 1.13 to 1.18.2.
+This page is for Minecraft 1.21.11, 26.1.2, and 26.2. Use the older ingredient pages for Minecraft 1.16.5 to 1.18.2.
 
 JEI's built-in item ingredient type is `VanillaTypes.ITEM_STACK`. Platform fluid ingredient types are `NeoForgeTypes.FLUID_STACK` on NeoForge and `FabricTypes.FLUID_STACK` on Fabric.
 

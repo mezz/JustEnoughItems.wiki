@@ -1,5 +1,5 @@
 # Set up your Gradle build script
-Version note: this page covers Minecraft 1.18.2 to 1.20.2 for Forge and Fabric. In the current README, the supported Minecraft versions in this setup family are 1.18.2, 1.19.2, and 1.20.1.
+Version note: this page covers Minecraft 1.18.2 to 1.20.1 for Forge and Fabric. In the current README, the supported Minecraft versions in this setup family are 1.18.2, 1.19.2, and 1.20.1.
 
 You can integrate and automatically download JEI for your mod project using Gradle.  
 Just add the following to your build script (`build.gradle`):  

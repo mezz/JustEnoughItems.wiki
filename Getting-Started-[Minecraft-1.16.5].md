@@ -1,5 +1,5 @@
 # Set up your Gradle build script
-Version note: this page covers Minecraft 1.13 to 1.18.1 for Forge. For Minecraft 1.18.2 to 1.20.2, use [Getting Started for Minecraft 1.18.2 to 1.20.2](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.2%5D).
+Version note: this page covers Minecraft 1.16.5 for Forge. For Minecraft 1.18.2 to 1.20.1, use [Getting Started for Minecraft 1.18.2 to 1.20.1](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D).
 
 You can integrate and automatically download JEI for your mod project using Gradle.  
 Just add the following to your build script (`build.gradle`):  
@@ -35,7 +35,7 @@ dependencies {
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the Minecraft version you are targeting in this range. (i.e. `1.16.5`)
+`${mc_version}` gets replaced by the Minecraft version you are targeting. (i.e. `1.16.5`)
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e `7.6.1.75`)
 
 For a list of available JEI versions, see [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).

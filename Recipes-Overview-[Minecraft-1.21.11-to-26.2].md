@@ -1,6 +1,6 @@
 # Recipes Overview
 
-This page is for Minecraft 1.21.11, 26.1.2, and 26.2. Use the older recipe pages for Minecraft 1.13 to 1.18.2.
+This page is for Minecraft 1.21.11, 26.1.2, and 26.2. Use the older recipe pages for Minecraft 1.16.5 to 1.18.2.
 
 # Vanilla Recipes
 

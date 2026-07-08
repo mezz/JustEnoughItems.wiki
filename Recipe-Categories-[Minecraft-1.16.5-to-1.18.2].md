@@ -1,5 +1,5 @@
 # Recipe Categories
-Version note: this page covers Minecraft 1.13 to 1.18.2. For Minecraft 1.21.11, 26.1.2, and 26.2, use [Recipe Categories for Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.21.11-to-26.2%5D).
+Version note: this page covers Minecraft 1.16.5 to 1.18.2. For Minecraft 1.21.11, 26.1.2, and 26.2, use [Recipe Categories for Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.21.11-to-26.2%5D).
 
 A recipe category defines everything that's common across entire categories of recipes. These include, but are not limited to: "crafting", "cooking" (for all furnace types), and "brewing".
 
@@ -22,8 +22,8 @@ Create a new class, which `implements` `IRecipeCategory<YourRecipeClass>`. The i
 * (OPTIONAL) isHandled() - Whether or not the recipe has been handled. 
 
 
-It may be best to take a look at `IRecipeCategory` if any of this seems confusing. You can find that interface [here](https://github.com/mezz/JustEnoughItems/blob/1.16/src/api/java/mezz/jei/api/recipe/category/IRecipeCategory.java)
+It may be best to take a look at `IRecipeCategory` in the API Javadocs for your target Minecraft version if any of this seems confusing.
 
 # Registering Your Category
 
-Once you have a finished recipe category, it's pretty simple to register! Make sure you've [created a JEI plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5B1.13-to-1.18.2%5D), then inside of `registerCategories`, call `IRecipeCategoryRegistration.addRecipeCategory(new YourModCategory())`.
+Once you have a finished recipe category, it's pretty simple to register! Make sure you've [created a JEI plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.16.5-to-1.18.2%5D), then inside of `registerCategories`, call `IRecipeCategoryRegistration.addRecipeCategory(new YourModCategory())`.

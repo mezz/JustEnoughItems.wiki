@@ -27,6 +27,7 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
+  compileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}")
   // at runtime, use the full JEI jar for NeoForge
   runtimeOnly("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
@@ -40,6 +41,7 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
+  compileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   compileOnly("mezz.jei:jei-${mc_version}-forge-api:${jei_version}")
   // at runtime, use the full JEI jar for Forge
   runtimeOnly("mezz.jei:jei-${mc_version}-forge:${jei_version}")
@@ -53,6 +55,7 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
+  modCompileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   modCompileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
   // at runtime, use the full JEI jar for Fabric
   modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
