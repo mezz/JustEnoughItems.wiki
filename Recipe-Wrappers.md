@@ -1,6 +1,7 @@
-# Recipe Wrappers
-Version note: this page covers Minecraft 1.12.2.
+> [!NOTE]
+> **Version note:** This page covers Minecraft 1.12.2.
 
+# Recipe Wrappers
 
 A recipe wrapper takes a recipe and "wraps" it, and exposes properties that JEI needs in order to understand the recipe.
 

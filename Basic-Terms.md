@@ -1,6 +1,7 @@
-# Basic Terms
-Version note: this page is shared by all Minecraft version sections.
+> [!NOTE]
+> **Version note:** This page is shared by all Minecraft version sections.
 
+# Basic Terms
 Ingredient
  * An ingredient is pretty much anything, but most commonly an `ItemStack` or `FluidStack`.
 

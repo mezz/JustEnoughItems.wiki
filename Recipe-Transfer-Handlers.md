@@ -1,6 +1,7 @@
-# Recipe Transfer Handlers
-Version note: this page covers Minecraft 1.12.2.
+> [!NOTE]
+> **Version note:** This page covers Minecraft 1.12.2.
 
+# Recipe Transfer Handlers
 
 Recipe Transfer Handlers let players click a [+] button on a recipe to make JEI move the items from the player's inventory directly into the crafting area.
 

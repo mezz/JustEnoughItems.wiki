@@ -1,7 +1,7 @@
+> [!NOTE]
+> **Version note:** This page covers Minecraft 1.21.11, 26.1.2, and 26.2. Other recipe overview pages: [Minecraft 1.12.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview), [Minecraft 1.16.5 and 1.18.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.16.5-to-1.18.2%5D).
+
 # Recipes Overview
-
-Version note: this page covers Minecraft 1.21.11, 26.1.2, and 26.2. Other recipe overview pages: [Minecraft 1.12.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview), [Minecraft 1.16.5 and 1.18.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.16.5-to-1.18.2%5D).
-
 # Vanilla Recipes
 
 JEI automatically includes many vanilla recipe types through `RecipeTypes`, including:
