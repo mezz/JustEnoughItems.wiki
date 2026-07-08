@@ -1,6 +1,6 @@
 # Recipe Categories
 
-This page is for Minecraft 1.21.11, 26.1.2, and 26.2. Use the older recipe category page for Minecraft 1.16.5 to 1.18.2.
+Version note: this page covers Minecraft 1.21.11, 26.1.2, and 26.2. Other recipe category pages: [Minecraft 1.12.2](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories), [Minecraft 1.16.5 to 1.18.2](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.16.5-to-1.18.2%5D).
 
 A recipe category defines how a recipe type is displayed in JEI. It provides the title, tab icon, layout size, ingredient slots, and any extra widgets or drawing.
 

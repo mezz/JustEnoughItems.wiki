@@ -1,5 +1,5 @@
 # Overview
-Version note: this page covers Minecraft 1.16.5 to 1.18.2. For Minecraft 1.21.11, 26.1.2, and 26.2, use [Ingredients and Visibility for Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D).
+Version note: this page covers Minecraft 1.16.5 to 1.18.2. Other ingredient pages: [Minecraft 1.12.2 adding items](https://github.com/mezz/JustEnoughItems/wiki/Adding-Items), [Minecraft 1.12.2 hiding ingredients](https://github.com/mezz/JustEnoughItems/wiki/Hiding-Ingredients), [Minecraft 1.21.11, 26.1.2, and 26.2 ingredients and visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D).
 
 JEI automatically adds items automatically from multiple sources, including:
 * Creative Tabs
