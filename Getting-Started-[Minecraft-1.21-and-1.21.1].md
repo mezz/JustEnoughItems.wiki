@@ -34,7 +34,6 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  compileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}")
   // at runtime, use the full JEI jar for NeoForge
   runtimeOnly("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
@@ -48,7 +47,6 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  compileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   compileOnly("mezz.jei:jei-${mc_version}-forge-api:${jei_version}")
   // at runtime, use the full JEI jar for Forge
   runtimeOnly("mezz.jei:jei-${mc_version}-forge:${jei_version}")
@@ -62,7 +60,6 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  modCompileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   modCompileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
   // at runtime, use the full JEI jar for Fabric
   modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
@@ -73,6 +70,8 @@ dependencies {
 
 `${mc_version}` gets replaced by the Minecraft version you are targeting on this page. (i.e. `1.21` or `1.21.1`)
 `${jei_version}` gets replaced by the version of JEI you want to use (i.e. `19.5.0.59`)
+
+The platform API artifacts depend on `jei-${mc_version}-common-api` in their Maven POMs, so you do not need to declare `common-api` separately.
 
 For a list of available JEI versions, see the badges below or click any one of them to be take to [the maven listing](https://maven.blamejared.com/mezz/jei/).
 

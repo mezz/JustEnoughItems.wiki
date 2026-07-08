@@ -32,7 +32,6 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  compileOnly("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}")
   // at runtime, use the full JEI jar for NeoForge
   runtimeOnly("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
@@ -46,7 +45,6 @@ dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  modCompileOnlyApi("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
   modCompileOnlyApi("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
   // at runtime, use the full JEI jar for Fabric
   modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
@@ -58,6 +56,8 @@ dependencies {
 `${mc_version}` gets replaced by the Minecraft version you are targeting. For this page, use `1.21.11`, `26.1.2`, or `26.2`.
 
 `${jei_version}` gets replaced by the JEI version you want to use. Use a JEI version that was published for your exact Minecraft version.
+
+The platform API artifacts depend on `jei-${mc_version}-common-api` in their Maven POMs, so you do not need to declare `common-api` separately.
 
 These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
 
