@@ -22,7 +22,7 @@
 
 [[List of Plugin Implementations|List-of-Plugin-Implementations]]
 
-### Minecraft 1.16.5 to 1.18.2
+### Minecraft 1.16.5 and 1.18.2
 1. Setup
   * [Getting Started for 1.16.5](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.16.5-to-1.18.2%5D)
@@ -36,7 +36,7 @@
 4. Other
   * [Essential Extras](https://github.com/mezz/JustEnoughItems/wiki/Essential-Extras-%5BMinecraft-1.16.5-to-1.18.2%5D)
 
-### Minecraft 1.18.2 to 1.20.1
+### Minecraft 1.18.2, 1.19.2, and 1.20.1
 1. Setup
   * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
 

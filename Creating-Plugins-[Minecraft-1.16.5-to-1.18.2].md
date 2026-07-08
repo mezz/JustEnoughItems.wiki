@@ -1,7 +1,7 @@
 # Creating a JEI Plugin
-Version note: this page covers Minecraft 1.16.5 to 1.18.2. Other plugin pages: [Minecraft 1.12.2](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins), [Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21.11-to-26.2%5D).
+Version note: this page covers Minecraft 1.16.5 and 1.18.2. Other plugin pages: [Minecraft 1.12.2](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins), [Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21.11-to-26.2%5D).
 
-Now that you're done with gradle in [Getting Started for Minecraft 1.16.5](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D) or [Getting Started for Minecraft 1.18.2 to 1.20.1](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D), it's time to create your plugin.
+Now that you're done with gradle in [Getting Started for Minecraft 1.16.5](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D) or [Getting Started for Minecraft 1.18.2, 1.19.2, and 1.20.1](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D), it's time to create your plugin.
 
 JEI plugins implement the `IModPlugin` and are annotated with `@JeiPlugin`.  
 
@@ -37,7 +37,7 @@ Plugins are broken into many stages, each with a specific purpose. Although ther
 2. `registerIngredients`
  * This is an advanced section where plugins tell JEI about ingredients. 
  * The Vanilla plugin registers `ItemStack` and `FluidStack` as ingredients here. 
- * Just about anything can be an ingredient. Non-item ingredient setup is not covered by this Minecraft 1.16.5 to 1.18.2 page.
+ * Just about anything can be an ingredient. Non-item ingredient setup is not covered by this Minecraft 1.16.5 and 1.18.2 page.
 3. `registerCategories`
  * This is where plugins tell JEI about custom recipe categories.
  * The Vanilla plugin uses this to register all of the Vanilla crafting categories (regular crafting, smelting, etc.)

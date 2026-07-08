@@ -1,5 +1,5 @@
 # Vanilla Recipes
-Version note: this page covers Minecraft 1.16.5 to 1.18.2. Other recipe overview pages: [Minecraft 1.12.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview), [Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.21.11-to-26.2%5D).
+Version note: this page covers Minecraft 1.16.5 and 1.18.2. Other recipe overview pages: [Minecraft 1.12.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview), [Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.21.11-to-26.2%5D).
 
 JEI has built-in recipes for nearly everything related to crafting. This includes:
 

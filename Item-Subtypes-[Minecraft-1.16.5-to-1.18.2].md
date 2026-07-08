@@ -1,5 +1,5 @@
 # The Subtype Problem
-Version note: this page covers Minecraft 1.16.5 to 1.18.2. Other item subtype or ingredient pages: [Minecraft 1.12.2 item subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes), [Minecraft 1.21.11, 26.1.2, and 26.2 ingredients and visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D).
+Version note: this page covers Minecraft 1.16.5 and 1.18.2. Other item subtype or ingredient pages: [Minecraft 1.12.2 item subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes), [Minecraft 1.21.11, 26.1.2, and 26.2 ingredients and visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D).
 
 Items can have unlimited variations by using NBT or capabilities. Not all of the extra information is important for recipes, but some of it necessary to tell items apart.   
 >Example: Your mod has a backpack that holds items, so it has a lot of NBT data. It has an upgrade recipe that only cares about the color of the backpack, but not the contents. How can JEI pay attention to the color but ignore the contents?

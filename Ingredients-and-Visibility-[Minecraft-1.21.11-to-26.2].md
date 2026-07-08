@@ -1,6 +1,6 @@
 # Ingredients and Visibility
 
-Version note: this page covers Minecraft 1.21.11, 26.1.2, and 26.2. Other ingredient pages: [Minecraft 1.12.2 adding items](https://github.com/mezz/JustEnoughItems/wiki/Adding-Items), [Minecraft 1.12.2 hiding ingredients](https://github.com/mezz/JustEnoughItems/wiki/Hiding-Ingredients), [Minecraft 1.12.2 item subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes), [Minecraft 1.16.5 to 1.18.2 adding and hiding items](https://github.com/mezz/JustEnoughItems/wiki/Adding-and-Hiding-Items-%5BMinecraft-1.16.5-to-1.18.2%5D), [Minecraft 1.16.5 to 1.18.2 item subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5BMinecraft-1.16.5-to-1.18.2%5D).
+Version note: this page covers Minecraft 1.21.11, 26.1.2, and 26.2. Other ingredient pages: [Minecraft 1.12.2 adding items](https://github.com/mezz/JustEnoughItems/wiki/Adding-Items), [Minecraft 1.12.2 hiding ingredients](https://github.com/mezz/JustEnoughItems/wiki/Hiding-Ingredients), [Minecraft 1.12.2 item subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes), [Minecraft 1.16.5 and 1.18.2 adding and hiding items](https://github.com/mezz/JustEnoughItems/wiki/Adding-and-Hiding-Items-%5BMinecraft-1.16.5-to-1.18.2%5D), [Minecraft 1.16.5 and 1.18.2 item subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5BMinecraft-1.16.5-to-1.18.2%5D).
 
 JEI's built-in item ingredient type is `VanillaTypes.ITEM_STACK`. Platform fluid ingredient types are `NeoForgeTypes.FLUID_STACK` on NeoForge and `FabricTypes.FLUID_STACK` on Fabric.
 
