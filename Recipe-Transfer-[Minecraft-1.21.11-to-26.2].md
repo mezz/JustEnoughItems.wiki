@@ -1,0 +1,143 @@
+> [!NOTE]
+> **Version note:** This page covers Minecraft 1.21.11, 26.1.2, and 26.2.
+>
+> Related pages for other README-supported versions:
+> - Minecraft 1.21 and 1.21.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D), [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21.11-to-26.2%5D), [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.21.11-to-26.2%5D)
+> - Minecraft 1.18.2, 1.19.2, and 1.20.1: [Recipe Transfer Handlers](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Transfer-Handlers), [Essential Extras](https://github.com/mezz/JustEnoughItems/wiki/Essential-Extras-%5BMinecraft-1.16.5-to-1.18.2%5D)
+> - Minecraft 1.16.5: [Recipe Transfer Handlers](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Transfer-Handlers), [Essential Extras](https://github.com/mezz/JustEnoughItems/wiki/Essential-Extras-%5BMinecraft-1.16.5-to-1.18.2%5D)
+> - Minecraft 1.12.2: [Recipe Transfer Handlers](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Transfer-Handlers)
+
+# Recipe Transfer
+
+Recipe transfer lets players click JEI's transfer button to move matching items from their inventory into your menu's recipe slots.
+
+Register transfer handlers in `registerRecipeTransferHandlers`.
+
+```java
+@Override
+public void registerRecipeTransferHandlers(IRecipeTransferRegistration registration) {
+  registration.addRecipeTransferHandler(
+    CrusherMenu.class,
+    ModMenus.CRUSHER.get(),
+    ExampleJeiPlugin.CRUSHING,
+    0,
+    2,
+    3,
+    36
+  );
+}
+```
+
+The simple overload is for normal menus with contiguous slot ranges:
+
+- `recipeSlotStart`: first slot in the machine's recipe area.
+- `recipeSlotCount`: number of recipe input slots.
+- `inventorySlotStart`: first player inventory slot the transfer can use.
+- `inventorySlotCount`: number of player inventory slots the transfer can use.
+
+These numbers are menu slot indexes, not screen coordinates.
+
+# Menu Type
+
+Pass the menu type when you have it. It narrows the handler to the exact menu type.
+
+```java
+registration.addRecipeTransferHandler(
+  CrusherMenu.class,
+  ModMenus.CRUSHER.get(),
+  ExampleJeiPlugin.CRUSHING,
+  0,
+  2,
+  3,
+  36
+);
+```
+
+If your integration cannot reference the menu type, pass `null` and rely on the container class.
+
+# Non-Contiguous Slots
+
+Use `IRecipeTransferInfo` when the slots are still normal `Slot` instances, but the input or inventory slots are not one continuous range.
+
+```java
+registration.addRecipeTransferHandler(new CrusherTransferInfo());
+```
+
+Your `IRecipeTransferInfo` should return:
+
+- `getContainerClass`
+- `getMenuType`
+- `getRecipeType`
+- `canHandle`
+- `getRecipeSlots`
+- `getInventorySlots`
+
+Return a user-facing error from `getHandlingError` when `canHandle` is false and the player should see why the transfer is unavailable.
+
+# Full Control
+
+Use `IRecipeTransferHandler` only when the default slot-based movement does not match your menu. Examples include encoded patterns, virtual inventories, security checks, or multi-step server packets.
+
+```java
+public final class CrusherTransferHandler implements IRecipeTransferHandler<CrusherMenu, CrusherRecipe> {
+  private final IRecipeTransferHandlerHelper transferHelper;
+
+  public CrusherTransferHandler(IRecipeTransferHandlerHelper transferHelper) {
+    this.transferHelper = transferHelper;
+  }
+
+  @Override
+  public Class<? extends CrusherMenu> getContainerClass() {
+    return CrusherMenu.class;
+  }
+
+  @Override
+  public Optional<MenuType<CrusherMenu>> getMenuType() {
+    return Optional.of(ModMenus.CRUSHER.get());
+  }
+
+  @Override
+  public IRecipeType<CrusherRecipe> getRecipeType() {
+    return ExampleJeiPlugin.CRUSHING;
+  }
+
+  @Override
+  public IRecipeTransferError transferRecipe(
+    CrusherMenu menu,
+    CrusherRecipe recipe,
+    IRecipeSlotsView recipeSlots,
+    Player player,
+    boolean maxTransfer,
+    boolean doTransfer
+  ) {
+    if (!menu.canUseRecipe(recipe)) {
+      return transferHelper.createUserErrorWithTooltip(
+        Component.translatable("jei.examplemod.transfer.locked")
+      );
+    }
+
+    if (doTransfer) {
+      ExamplePackets.sendTransferRecipe(menu.containerId, recipe.id(), maxTransfer);
+    }
+
+    return null;
+  }
+}
+```
+
+Register it with the helper from `IRecipeTransferRegistration`.
+
+```java
+registration.addRecipeTransferHandler(
+  new CrusherTransferHandler(registration.getTransferHelper()),
+  ExampleJeiPlugin.CRUSHING
+);
+```
+
+Use `IRecipeTransferRegistration#getTransferHelper` to create standard errors and to reuse JEI's basic transfer logic when you only need to add a small check.
+
+# Client And Server Support
+
+Recipe transfer starts on the client, but real item movement must be validated by the server. The client-side handler should be treated as a request builder, not an authority.
+
+Before writing a custom packet, check whether the normal slot-based transfer is enough. It handles common cases and gives players standard JEI error highlighting.
