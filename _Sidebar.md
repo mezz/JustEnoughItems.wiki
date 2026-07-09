@@ -21,8 +21,6 @@
 4. Screen Integration
   * [GUI Integration](https://github.com/mezz/JustEnoughItems/wiki/GUI-Integration-%5BMinecraft-1.21.11-to-26.2%5D)
   * [Runtime JEI Integration](https://github.com/mezz/JustEnoughItems/wiki/Runtime-JEI-Integration-%5BMinecraft-1.21.11-to-26.2%5D)
-5. Troubleshooting
-  * [Troubleshooting JEI Integration](https://github.com/mezz/JustEnoughItems/wiki/Troubleshooting-JEI-Integration-%5BMinecraft-1.21.11-to-26.2%5D)
 
 ### Minecraft 1.21 and 1.21.1
 1. Setup
