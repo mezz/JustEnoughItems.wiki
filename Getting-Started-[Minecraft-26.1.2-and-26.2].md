@@ -1,11 +1,12 @@
 > [!NOTE]
-> **Version note:** This page covers Minecraft 1.21.11, 26.1.2, and 26.2. These versions share separate common, NeoForge, and Fabric API artifacts.
+> **Version note:** This page covers Minecraft 26.1.2 and 26.2. These versions use separate common, NeoForge, and Fabric API artifacts.
 >
 > Other setup pages:
 > - Minecraft 1.12.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started)
 > - Minecraft 1.16.5: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
 > - Minecraft 1.18.2, 1.19.2, and 1.20.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
 > - Minecraft 1.21 and 1.21.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
+> - Minecraft 1.21.11: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11%5D)
 
 # Set up your Gradle build script
 ## Repositories
@@ -40,24 +41,26 @@ dependencies {
 
 ## Dependencies for Loom (for Fabric)
 
+Minecraft 26.1.2 and 26.2 use non-remapped JEI artifacts, so use normal Gradle dependency configurations instead of Loom's `mod*` configurations.
+
 ```gradle
 dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  modCompileOnlyApi("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
+  compileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
   // at runtime, use the full JEI jar for Fabric
-  modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
+  runtimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
 }
 ```
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the Minecraft version you are targeting. For this page, use `1.21.11`, `26.1.2`, or `26.2`.
+`${mc_version}` gets replaced by `26.1.2` or `26.2`.
 
 `${jei_version}` gets replaced by the JEI version you want to use. Use a JEI version that was published for your exact Minecraft version.
 
-The platform API artifacts depend on `jei-${mc_version}-common-api` in their Maven POMs, so you do not need to declare `common-api` separately.
+The platform API artifacts depend on their matching common API artifact in their Maven POMs, so you do not need to declare the common API separately.
 
 These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
 

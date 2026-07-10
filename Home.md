@@ -7,7 +7,8 @@ Reference this wiki for overall direction, and use the Javadocs in the API for e
   * [Getting Started 1.16.5 for Forge](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D) or
   * [Getting Started 1.18.2, 1.19.2, and 1.20.1 for Forge or Fabric](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
   * [Getting Started 1.21 and 1.21.1 for NeoForge, Forge, or Fabric](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
-  * [Getting Started Minecraft 1.21.11, 26.1.2, and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Getting Started Minecraft 1.21.11](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11%5D)
+  * [Getting Started Minecraft 26.1.2 and 26.2](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
 
 * Once you've done that, 
   * [[create your plugin 1.12.2|Creating-Plugins]] or

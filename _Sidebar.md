@@ -2,9 +2,29 @@
 
 [[List of Plugin Implementations|List-of-Plugin-Implementations]]
 
-### Minecraft 1.21.11, 26.1.2, and 26.2
+### Minecraft 26.1.2 and 26.2
 1. Setup
-  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
+  * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Basic Terms](https://github.com/mezz/JustEnoughItems/wiki/Basic-Terms)
+2. Ingredients and Search
+  * [Ingredients and Visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Item and Fluid Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Custom Ingredient Types](https://github.com/mezz/JustEnoughItems/wiki/Custom-Ingredient-Types-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Search and Info Pages](https://github.com/mezz/JustEnoughItems/wiki/Search-and-Info-Pages-%5BMinecraft-1.21.11-to-26.2%5D)
+3. Recipes
+  * [Overview/What To Do](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Custom Machine Recipes](https://github.com/mezz/JustEnoughItems/wiki/Custom-Machine-Recipes-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Recipe Transfer](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Transfer-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Vanilla Recipe Extensions](https://github.com/mezz/JustEnoughItems/wiki/Vanilla-Recipe-Extensions-%5BMinecraft-1.21.11-to-26.2%5D)
+4. Screen Integration
+  * [GUI Integration](https://github.com/mezz/JustEnoughItems/wiki/GUI-Integration-%5BMinecraft-1.21.11-to-26.2%5D)
+  * [Runtime JEI Integration](https://github.com/mezz/JustEnoughItems/wiki/Runtime-JEI-Integration-%5BMinecraft-1.21.11-to-26.2%5D)
+
+### Minecraft 1.21.11
+1. Setup
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21.11-to-26.2%5D)
   * [Basic Terms](https://github.com/mezz/JustEnoughItems/wiki/Basic-Terms)
 2. Ingredients and Search
