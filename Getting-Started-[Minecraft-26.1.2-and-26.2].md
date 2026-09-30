@@ -1,11 +1,11 @@
 > [!NOTE]
-> **Version note:** This page covers Minecraft 26.1.2 and 26.2. These versions use separate common, NeoForge, and Fabric API artifacts.
+> **Version note:** This page covers Minecraft 26.1.2–26.3. These versions use separate common, NeoForge, and Fabric API artifacts.
 >
 > Other setup pages:
 > - Minecraft 1.12.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started)
 > - Minecraft 1.16.5: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
-> - Minecraft 1.18.2, 1.19.2, and 1.20.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
-> - Minecraft 1.21 and 1.21.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
+> - Minecraft 1.18.2–1.20.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
+> - Minecraft 1.21–1.21.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
 > - Minecraft 1.21.11: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11%5D)
 
 # Set up your Gradle build script
@@ -54,7 +54,7 @@ dependencies {
 
 ## Dependencies for Loom (for Fabric)
 
-Minecraft 26.1.2 and 26.2 use non-remapped JEI artifacts, so use `compileOnly` for the API and `localRuntime` for the optional development mod. Loom provides `localRuntime` and wires it into development runs automatically; no custom `configurations` block is needed.
+Minecraft 26.1.2–26.3 use non-remapped JEI artifacts, so use `compileOnly` for the API and `localRuntime` for the optional development mod. Loom provides `localRuntime` and wires it into development runs automatically; no custom `configurations` block is needed.
 
 ```gradle
 dependencies {
@@ -69,7 +69,7 @@ dependencies {
 
 # Choose a Version
 
-`${mc_version}` gets replaced by `26.1.2` or `26.2`.
+`${mc_version}` gets replaced by your target Minecraft version in the 26.1.2–26.3 range.
 
 `${jei_version}` gets replaced by the JEI version you want to use. Use a JEI version that was published for your exact Minecraft version.
 
@@ -80,8 +80,8 @@ These properties can be set in a file named `gradle.properties`, placed in the s
 For example:
 
 ```properties
-mc_version=26.2
-jei_version=30.7.0.41
+mc_version=26.3
+jei_version=31.8.0.48
 ```
 
 # Why compile against the API?

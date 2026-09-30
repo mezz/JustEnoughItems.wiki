@@ -1,9 +1,9 @@
 > [!NOTE]
-> **Version note:** This page covers ingredient visibility, extra ingredients, subtypes, aliases, and descriptions for Minecraft 1.21 and 1.21.1.
+> **Version note:** This page covers ingredient visibility, extra ingredients, subtypes, aliases, and descriptions for Minecraft 1.21–1.21.1.
 >
 > Other ingredient pages:
-> - Minecraft 1.21.11, 26.1.2, and 26.2: [Ingredients and Visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D), [Custom Ingredient Types](https://github.com/mezz/JustEnoughItems/wiki/Custom-Ingredient-Types-%5BMinecraft-1.21.11-to-26.2%5D), [Search and Info Pages](https://github.com/mezz/JustEnoughItems/wiki/Search-and-Info-Pages-%5BMinecraft-1.21.11-to-26.2%5D)
-> - Minecraft 1.16.5, 1.18.2, 1.19.2, and 1.20.1: [Adding/Hiding Items](https://github.com/mezz/JustEnoughItems/wiki/Adding-and-Hiding-Items-%5BMinecraft-1.16.5-to-1.18.2%5D), [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5BMinecraft-1.16.5-to-1.18.2%5D)
+> - Minecraft 1.21.11–26.3: [Ingredients and Visibility](https://github.com/mezz/JustEnoughItems/wiki/Ingredients-and-Visibility-%5BMinecraft-1.21.11-to-26.2%5D), [Custom Ingredient Types](https://github.com/mezz/JustEnoughItems/wiki/Custom-Ingredient-Types-%5BMinecraft-1.21.11-to-26.2%5D), [Search and Info Pages](https://github.com/mezz/JustEnoughItems/wiki/Search-and-Info-Pages-%5BMinecraft-1.21.11-to-26.2%5D)
+> - Minecraft 1.16.5–1.20.1: [Adding/Hiding Items](https://github.com/mezz/JustEnoughItems/wiki/Adding-and-Hiding-Items-%5BMinecraft-1.16.5-to-1.18.2%5D), [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes-%5BMinecraft-1.16.5-to-1.18.2%5D)
 > - Minecraft 1.12.2: [Adding Items](https://github.com/mezz/JustEnoughItems/wiki/Adding-Items), [Hiding Ingredients](https://github.com/mezz/JustEnoughItems/wiki/Hiding-Ingredients), [Item Subtypes](https://github.com/mezz/JustEnoughItems/wiki/Item-Subtypes), [Non-Item Ingredients](https://github.com/mezz/JustEnoughItems/wiki/Non-Item-Ingredients)
 
 # Ingredients and Visibility

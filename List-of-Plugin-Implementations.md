@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Version note:** This page covers example plugin implementations for Minecraft 1.12.2, 1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.21, 1.21.1, 1.21.11, 26.1.2, and 26.2.
+> **Version note:** This page covers example plugin implementations for Minecraft 1.12.2–26.3.
 
 # List of Plugin Implementations
 
@@ -9,16 +9,16 @@ Use examples from the Minecraft version you target: registration method names, M
 > [!TIP]
 > Version links point to source folders or focused plugin files on the matching branch.
 
-## Minecraft 1.21.11, 26.1.2, and 26.2
+## Minecraft 1.21.11–26.3
 
- * Vanilla Minecraft - [1.21.11](https://github.com/mezz/JustEnoughItems/tree/1.21.11/Library/src/main/java/mezz/jei/library/plugins/vanilla), [26.1.2](https://github.com/mezz/JustEnoughItems/tree/26.1/Library/src/main/java/mezz/jei/library/plugins/vanilla), [26.2](https://github.com/mezz/JustEnoughItems/tree/26.2/Library/src/main/java/mezz/jei/library/plugins/vanilla)
+ * Vanilla Minecraft - [1.21.11](https://github.com/mezz/JustEnoughItems/tree/1.21.11/Library/src/main/java/mezz/jei/library/plugins/vanilla), [26.1.2](https://github.com/mezz/JustEnoughItems/tree/26.1/Library/src/main/java/mezz/jei/library/plugins/vanilla), [26.2](https://github.com/mezz/JustEnoughItems/tree/26.2/Library/src/main/java/mezz/jei/library/plugins/vanilla), [26.3](https://github.com/mezz/JustEnoughItems/tree/26.3/Library/src/main/java/mezz/jei/library/plugins/vanilla)
    * JEI's built-in vanilla integration with categories, recipes, catalysts, GUI handlers, vanilla extensions, subtypes, aliases, and recipe transfer.
- * JEI Test Plugin - [1.21.11](https://github.com/mezz/JustEnoughItems/blob/1.21.11/NeoForge/src/test/java/mezz/jei/test/lib/TestPlugin.java), [26.1.2](https://github.com/mezz/JustEnoughItems/blob/26.1/NeoForge/src/test/java/mezz/jei/test/lib/TestPlugin.java), [26.2](https://github.com/mezz/JustEnoughItems/blob/26.2/NeoForge/src/test/java/mezz/jei/test/lib/TestPlugin.java)
+ * JEI Test Plugin - [1.21.11](https://github.com/mezz/JustEnoughItems/blob/1.21.11/NeoForge/src/test/java/mezz/jei/test/lib/TestPlugin.java), [26.1.2](https://github.com/mezz/JustEnoughItems/blob/26.1/NeoForge/src/test/java/mezz/jei/test/lib/TestPlugin.java), [26.2](https://github.com/mezz/JustEnoughItems/blob/26.2/NeoForge/src/test/java/mezz/jei/test/lib/TestPlugin.java), [26.3](https://github.com/mezz/JustEnoughItems/blob/26.3/NeoForge/src/test/java/mezz/jei/test/lib/TestPlugin.java)
    * Compact custom ingredient registration example.
  * Mekanism - [1.21.11](https://github.com/mekanism/Mekanism/tree/1.21.11/src/main/java/mekanism/client/recipe_viewer/jei), [26.1](https://github.com/mekanism/Mekanism/tree/26.1/src/main/java/mekanism/client/recipe_viewer/jei), [26.2](https://github.com/mekanism/Mekanism/tree/26.2/src/main/java/mekanism/client/recipe_viewer/jei)
    * Machine recipe categories, catalysts, ingredients, and transfer handlers.
 
-## Minecraft 1.21 and 1.21.1
+## Minecraft 1.21–1.21.1
 
  * Vanilla Minecraft - [1.21.1](https://github.com/mezz/JustEnoughItems/tree/1.21.1/Library/src/main/java/mezz/jei/library/plugins/vanilla)
    * JEI's built-in vanilla integration with categories, recipes, catalysts, GUI handlers, vanilla extensions, subtypes, aliases, and recipe transfer.
@@ -35,7 +35,7 @@ Use examples from the Minecraft version you target: registration method names, M
  * Botania - [1.21.1](https://github.com/VazkiiMods/Botania/tree/1.21.1-porting/Xplat/src/main/java/vazkii/botania/client/integration/jei)
    * Custom recipe categories, ingredient layouts, and item information.
 
-## Minecraft 1.18.2, 1.19.2, and 1.20.1
+## Minecraft 1.18.2–1.20.1
 
  * Vanilla Minecraft - [1.18.2](https://github.com/mezz/JustEnoughItems/tree/1.18/Common/src/main/java/mezz/jei/common/plugins/vanilla), [1.19.2](https://github.com/mezz/JustEnoughItems/tree/1.19/Library/src/main/java/mezz/jei/library/plugins/vanilla), [1.20.1](https://github.com/mezz/JustEnoughItems/tree/1.20.1/Library/src/main/java/mezz/jei/library/plugins/vanilla)
    * JEI's built-in vanilla integration with categories, recipes, catalysts, GUI handlers, vanilla extensions, subtypes, aliases, and recipe transfer.

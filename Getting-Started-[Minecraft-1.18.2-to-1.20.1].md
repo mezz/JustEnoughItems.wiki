@@ -1,12 +1,12 @@
 > [!NOTE]
-> **Version note:** This page covers Minecraft 1.18.2, 1.19.2, and 1.20.1 for Forge and Fabric.
+> **Version note:** This page covers Minecraft 1.18.2–1.20.1 for Forge and Fabric.
 >
 > Other setup pages:
 > - Minecraft 1.12.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started)
 > - Minecraft 1.16.5: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
-> - Minecraft 1.21 and 1.21.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
+> - Minecraft 1.21–1.21.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
 > - Minecraft 1.21.11: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11%5D)
-> - Minecraft 26.1.2 and 26.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
+> - Minecraft 26.1.2–26.3: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
 
 # Set up your Gradle build script
 
@@ -72,7 +72,7 @@ dependencies {
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the Minecraft version you are targeting on this page. (i.e. `1.18.2`, `1.19.2`, or `1.20.1`)
+`${mc_version}` gets replaced by your target Minecraft version in the 1.18.2–1.20.1 range.
 `${jei_version}` gets replaced by the matching version of JEI you want to use.
 
 For a list of available JEI versions, see [CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).

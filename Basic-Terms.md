@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Version note:** This page is shared by all README-listed Minecraft versions: 1.12.2, 1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.21, 1.21.1, 1.21.11, 26.1.2, and 26.2.
+> **Version note:** This page is shared by all README-listed Minecraft versions: 1.12.2–26.3.
 
 # Basic Terms
 Ingredient

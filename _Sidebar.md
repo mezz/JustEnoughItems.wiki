@@ -2,7 +2,7 @@
 
 [[List of Plugin Implementations|List-of-Plugin-Implementations]]
 
-### Minecraft 26.1.2 and 26.2
+### Minecraft 26.1.2–26.3
 1. Setup
   * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21.11-to-26.2%5D)
@@ -42,7 +42,7 @@
   * [GUI Integration](https://github.com/mezz/JustEnoughItems/wiki/GUI-Integration-%5BMinecraft-1.21.11-to-26.2%5D)
   * [Runtime JEI Integration](https://github.com/mezz/JustEnoughItems/wiki/Runtime-JEI-Integration-%5BMinecraft-1.21.11-to-26.2%5D)
 
-### Minecraft 1.21 and 1.21.1
+### Minecraft 1.21–1.21.1
 1. Setup
   * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21-and-1.21.1%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.21-and-1.21.1%5D)
@@ -55,7 +55,7 @@
   * [Overview/What To Do](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.21-and-1.21.1%5D)
   * [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.21-and-1.21.1%5D)
 
-### Minecraft 1.18.2, 1.19.2, and 1.20.1
+### Minecraft 1.18.2–1.20.1
 1. Setup
   * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.16.5-to-1.18.2%5D)
