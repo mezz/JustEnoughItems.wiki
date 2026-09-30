@@ -9,8 +9,6 @@
 > - Minecraft 26.1.2 and 26.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
 
 # Set up your Gradle build script
-You can integrate and automatically download JEI for your mod project using Gradle.  
-Just add the following to your build script (`build.gradle`):  
 
 ## Repositories
 ```gradle
@@ -30,6 +28,10 @@ repositories {
 
 ## Dependencies using FG2
 
+ForgeGradle 2 uses the legacy `deobfProvided` and `runtime` configurations. Keep these names for this toolchain; the `localRuntime` / `runtimeOnly` examples on newer setup pages are not drop-in replacements. The API classifier is used for compilation and the full JEI jar is loaded for development testing.
+
+If you publish your mod to Maven and JEI is optional, check your generated POM and omit the JEI runtime dependency from that publication. A legacy `runtime` declaration can otherwise become a transitive dependency of your mod. This Gradle setup does not declare a required Forge mod dependency.
+
 ```gradle
 dependencies {
   // compile against the JEI API but do not include it at runtime
@@ -46,17 +48,18 @@ Then refresh your project in your IDE.
 
 # Choose a Version
 
-`${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.10.2`)  
-`${jei_version}` gets replaced by the version of JEI you want to use (i.e `3.13.0.330`)
+`${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.12.2`)
+
+`${jei_version}` gets replaced by the version of JEI you want to use (i.e. `4.16.1.302`)
 
 For a list of available JEI versions, see [CurseForge](https://minecraft.curseforge.com/projects/jei/files) or [the maven listing](http://dvs1.progwml6.com/files/maven/mezz/jei/).
 
 These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
 
 For this example, your `gradle.properties` would look like this:
-```proerties
-mc_version=1.10.2
-jei_version=3.13.0.330
+```properties
+mc_version=1.12.2
+jei_version=4.16.1.302
 ```
 
 # Examples of working build.gradle 

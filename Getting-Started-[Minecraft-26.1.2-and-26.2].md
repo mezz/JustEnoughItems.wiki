@@ -9,6 +9,7 @@
 > - Minecraft 1.21.11: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11%5D)
 
 # Set up your Gradle build script
+
 ## Repositories
 
 ```gradle
@@ -28,20 +29,32 @@ repositories {
 
 ## Dependencies for NeoGradle (for NeoForge)
 
+The same dependency declarations work with **ModDevGradle** for NeoForge. Neither toolchain needs `fg.deobf` or Loom's `mod*` configurations here.
+
+The `localRuntime` configuration below adds JEI to your development runtime without adding it to the dependencies you publish. If your MDK already configures `localRuntime`, keep that configuration block only once.
+
 ```gradle
+configurations {
+  localRuntime {
+    canBeConsumed = false
+    canBeResolved = false
+  }
+  runtimeClasspath.extendsFrom localRuntime
+}
+
 dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
   compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}")
-  // at runtime, use the full JEI jar for NeoForge
-  runtimeOnly("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
+  // load the full JEI jar for development testing on NeoForge
+  localRuntime("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
 }
 ```
 
 ## Dependencies for Loom (for Fabric)
 
-Minecraft 26.1.2 and 26.2 use non-remapped JEI artifacts, so use normal Gradle dependency configurations instead of Loom's `mod*` configurations.
+Minecraft 26.1.2 and 26.2 use non-remapped JEI artifacts, so use `compileOnly` for the API and `localRuntime` for the optional development mod. Loom provides `localRuntime` and wires it into development runs automatically; no custom `configurations` block is needed.
 
 ```gradle
 dependencies {
@@ -49,8 +62,8 @@ dependencies {
 
   // compile against the JEI API but do not include it at runtime
   compileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
-  // at runtime, use the full JEI jar for Fabric
-  runtimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
+  // load the full JEI jar for development testing on Fabric
+  localRuntime("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
 }
 ```
 

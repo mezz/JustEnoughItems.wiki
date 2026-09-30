@@ -9,8 +9,6 @@
 > - Minecraft 26.1.2 and 26.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
 
 # Set up your Gradle build script
-You can integrate and automatically download JEI for your mod project using Gradle.  
-Just add the following to your build script (`build.gradle`):  
 
 ## Repositories
 ```gradle
@@ -30,31 +28,55 @@ repositories {
 
 ## Dependencies for NeoGradle (for NeoForge)
 
+The same dependency declarations work with **ModDevGradle** for NeoForge. Neither toolchain needs `fg.deobf` or Loom's `mod*` configurations here.
+
+The `localRuntime` configuration below adds JEI to your development runtime without adding it to the dependencies you publish. If your MDK already configures `localRuntime`, keep that configuration block only once.
+
 ```gradle
+configurations {
+  localRuntime {
+    canBeConsumed = false
+    canBeResolved = false
+  }
+  runtimeClasspath.extendsFrom localRuntime
+}
+
 dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
   compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}")
-  // at runtime, use the full JEI jar for NeoForge
-  runtimeOnly("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
+  // load the full JEI jar for development testing on NeoForge
+  localRuntime("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
 }
 ```
 
 ## Dependencies for ForgeGradle (for Forge)
 
+The `localRuntime` configuration below adds JEI to your development runtime without adding it to the dependencies you publish. If your MDK already configures `localRuntime`, keep that configuration block only once.
+
 ```gradle
+configurations {
+  localRuntime {
+    canBeConsumed = false
+    canBeResolved = false
+  }
+  runtimeClasspath.extendsFrom localRuntime
+}
+
 dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  compileOnly("mezz.jei:jei-${mc_version}-forge-api:${jei_version}")
-  // at runtime, use the full JEI jar for Forge
-  runtimeOnly("mezz.jei:jei-${mc_version}-forge:${jei_version}")
+  compileOnly(fg.deobf("mezz.jei:jei-${mc_version}-forge-api:${jei_version}"))
+  // load the full JEI jar for development testing on Forge
+  localRuntime(fg.deobf("mezz.jei:jei-${mc_version}-forge:${jei_version}"))
 }
 ```
 
 ## Dependencies for Loom (for Fabric)
+
+Loom provides `modLocalRuntime` and wires it into development runs automatically; no custom `configurations` block is needed. These Minecraft versions need Loom remapping, so keep the `mod*` configurations.
 
 ```gradle
 dependencies {
@@ -62,8 +84,8 @@ dependencies {
 
   // compile against the JEI API but do not include it at runtime
   modCompileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
-  // at runtime, use the full JEI jar for Fabric
-  modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
+  // load the full JEI jar for development testing on Fabric
+  modLocalRuntime("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
 }
 ```
 

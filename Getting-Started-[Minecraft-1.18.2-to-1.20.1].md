@@ -9,8 +9,6 @@
 > - Minecraft 26.1.2 and 26.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
 
 # Set up your Gradle build script
-You can integrate and automatically download JEI for your mod project using Gradle.  
-Just add the following to your build script (`build.gradle`):  
 
 ## Repositories
 ```gradle
@@ -35,28 +33,40 @@ repositories {
 
 ## Dependencies for ForgeGradle
 
+The `localRuntime` configuration below adds JEI to your development runtime without adding it to the dependencies you publish. If your MDK already configures `localRuntime`, keep that configuration block only once.
+
 ```gradle
+configurations {
+  localRuntime {
+    canBeConsumed = false
+    canBeResolved = false
+  }
+  runtimeClasspath.extendsFrom localRuntime
+}
+
 dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
   compileOnly(fg.deobf("mezz.jei:jei-${mc_version}-forge-api:${jei_version}"))
-  compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"))
-  // at runtime, use the full JEI jar for Forge
-  runtimeOnly(fg.deobf("mezz.jei:jei-${mc_version}-forge:${jei_version}"))
+  compileOnly(fg.deobf("mezz.jei:jei-${mc_version}-common-api:${jei_version}"))
+  // load the full JEI jar for development testing on Forge
+  localRuntime(fg.deobf("mezz.jei:jei-${mc_version}-forge:${jei_version}"))
 }
 ```
 
 ## Dependencies for Fabric Loom
+
+Loom provides `modLocalRuntime` and wires it into development runs automatically; no custom `configurations` block is needed. These Minecraft versions need Loom remapping, so keep the `mod*` configurations.
 
 ```gradle
 dependencies {
   /* other minecraft dependencies are here */
 
   // compile against the JEI API but do not include it at runtime
-  modCompileOnlyApi("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
-  // at runtime, use the full JEI jar for Fabric
-  modRuntimeOnly("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
+  modCompileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
+  // load the full JEI jar for development testing on Fabric
+  modLocalRuntime("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
 }
 ```
 

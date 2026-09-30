@@ -9,8 +9,6 @@
 > - Minecraft 26.1.2 and 26.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
 
 # Set up your Gradle build script
-You can integrate and automatically download JEI for your mod project using Gradle.  
-Just add the following to your build script (`build.gradle`):  
 
 ## Repositories
 ```gradle
@@ -30,14 +28,24 @@ repositories {
 
 ## Dependencies using FG3
 
+The `localRuntime` configuration below adds JEI to your development runtime without adding it to the dependencies you publish. If your MDK already configures `localRuntime`, keep that configuration block only once.
+
 ```gradle
+configurations {
+  localRuntime {
+    canBeConsumed = false
+    canBeResolved = false
+  }
+  runtimeClasspath.extendsFrom localRuntime
+}
+
 dependencies {
   /* minecraft dependency is here */
 
   // compile against the JEI API but do not include it at runtime
   compileOnly fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}:api")
-  // at runtime, use the full JEI jar
-  runtimeOnly fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}")
+  // load the full JEI jar for development testing only
+  localRuntime fg.deobf("mezz.jei:jei-${mc_version}:${jei_version}")
 }
 ```
 
