@@ -55,9 +55,9 @@
   * [Overview/What To Do](https://github.com/mezz/JustEnoughItems/wiki/Recipes-Overview-%5BMinecraft-1.21-and-1.21.1%5D)
   * [Recipe Categories](https://github.com/mezz/JustEnoughItems/wiki/Recipe-Categories-%5BMinecraft-1.21-and-1.21.1%5D)
 
-### Minecraft 1.18.2–1.20.1
+### Minecraft 1.19.2 and 1.20.1
 1. Setup
-  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
+  * [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.19.2-and-1.20.1%5D)
   * [Creating Your Plugin](https://github.com/mezz/JustEnoughItems/wiki/Creating-Plugins-%5BMinecraft-1.16.5-to-1.18.2%5D)
   * [Basic Terms](https://github.com/mezz/JustEnoughItems/wiki/Basic-Terms)
 2. Item Ingredients

@@ -4,33 +4,44 @@
 > Other setup pages:
 > - Minecraft 1.12.2: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started)
 > - Minecraft 1.16.5: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.16.5%5D)
-> - Minecraft 1.18.2–1.20.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.18.2-to-1.20.1%5D)
+> - Minecraft 1.19.2 and 1.20.1: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.19.2-and-1.20.1%5D)
 > - Minecraft 1.21.11: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-1.21.11%5D)
 > - Minecraft 26.1.2–26.3: [Getting Started](https://github.com/mezz/JustEnoughItems/wiki/Getting-Started-%5BMinecraft-26.1.2-and-26.2%5D)
 
 # Set up your Gradle build script
 
-## Repositories
+Start with an existing Minecraft project targeting Java 21. Choose your mod loader below, then expand the option matching your project's build tool.
+
+## Choose a Version
+
+The badges show the latest JEI versions for each Minecraft version and mod loader. Click a badge to browse releases.
+
+| Minecraft | NeoForge | Forge | Fabric |
+| --- | --- | --- | --- |
+| 1.21 | [![JEI for NeoForge 1.21](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21-neoforge%2Fmaven-metadata.xml&label=NeoForge)](https://maven.blamejared.com/mezz/jei/jei-1.21-neoforge/) | [![JEI for Forge 1.21](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21-forge%2Fmaven-metadata.xml&label=Forge)](https://maven.blamejared.com/mezz/jei/jei-1.21-forge/) | [![JEI for Fabric 1.21](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21-fabric%2Fmaven-metadata.xml&label=Fabric)](https://maven.blamejared.com/mezz/jei/jei-1.21-fabric/) |
+| 1.21.1 | [![JEI for NeoForge 1.21.1](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21.1-neoforge%2Fmaven-metadata.xml&label=NeoForge)](https://maven.blamejared.com/mezz/jei/jei-1.21.1-neoforge/) | [![JEI for Forge 1.21.1](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21.1-forge%2Fmaven-metadata.xml&label=Forge)](https://maven.blamejared.com/mezz/jei/jei-1.21.1-forge/) | [![JEI for Fabric 1.21.1](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21.1-fabric%2Fmaven-metadata.xml&label=Fabric)](https://maven.blamejared.com/mezz/jei/jei-1.21.1-fabric/) |
+
+Add the matching versions to `gradle.properties` beside your `build.gradle`:
+
+```properties
+mc_version=1.21.1
+jei_version=<matching JEI version>
+```
+
+## Maven repositories
+
 ```gradle
 repositories {
-  maven {
-    // location of the maven that hosts JEI files since January 2023
-    name = "Jared's maven"
-    url = "https://maven.blamejared.com/"
-  }
-  maven {
-    // location of a maven mirror for JEI files, as a fallback
-    name = "ModMaven"
-    url = "https://modmaven.dev"
-  }
+  maven { url = "https://maven.blamejared.com/" }
 }
 ```
 
-## Dependencies for NeoGradle (for NeoForge)
+## NeoForge
 
-The same dependency declarations work with **ModDevGradle** for NeoForge. Neither toolchain needs `fg.deobf` or Loom's `mod*` configurations here.
+<details>
+<summary>ModDevGradle / NeoGradle</summary>
 
-The `localRuntime` configuration below adds JEI to your development runtime without adding it to the dependencies you publish. If your MDK already configures `localRuntime`, keep that configuration block only once.
+Add this configuration to `build.gradle` if it is not already present:
 
 ```gradle
 configurations {
@@ -40,20 +51,28 @@ configurations {
   }
   runtimeClasspath.extendsFrom localRuntime
 }
+```
 
+```gradle
 dependencies {
-  /* other minecraft dependencies are here */
-
-  // compile against the JEI API but do not include it at runtime
+  // Compile against the JEI API without adding it as a runtime dependency.
   compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}")
-  // load the full JEI jar for development testing on NeoForge
+
+  // Load the full JEI mod for development testing on NeoForge.
   localRuntime("mezz.jei:jei-${mc_version}-neoforge:${jei_version}")
 }
 ```
 
-## Dependencies for ForgeGradle (for Forge)
+</details>
 
-The `localRuntime` configuration below adds JEI to your development runtime without adding it to the dependencies you publish. If your MDK already configures `localRuntime`, keep that configuration block only once.
+## Forge
+
+<details>
+<summary>ForgeGradle 7 / 6</summary>
+
+For a new project, start from Forge's [FG7 MDK](https://github.com/MinecraftForge/MDKExamples/tree/master/traditional-mdk/fg7).
+
+Add this configuration to `build.gradle` if it is not already present:
 
 ```gradle
 configurations {
@@ -63,60 +82,41 @@ configurations {
   }
   runtimeClasspath.extendsFrom localRuntime
 }
-
-dependencies {
-  /* other minecraft dependencies are here */
-
-  // compile against the JEI API but do not include it at runtime
-  compileOnly(fg.deobf("mezz.jei:jei-${mc_version}-forge-api:${jei_version}"))
-  // load the full JEI jar for development testing on Forge
-  localRuntime(fg.deobf("mezz.jei:jei-${mc_version}-forge:${jei_version}"))
-}
 ```
-
-## Dependencies for Loom (for Fabric)
-
-Loom provides `modLocalRuntime` and wires it into development runs automatically; no custom `configurations` block is needed. These Minecraft versions need Loom remapping, so keep the `mod*` configurations.
 
 ```gradle
 dependencies {
-  /* other minecraft dependencies are here */
+  // Compile against the JEI API without adding it as a runtime dependency.
+  compileOnly("mezz.jei:jei-${mc_version}-forge-api:${jei_version}")
 
-  // compile against the JEI API but do not include it at runtime
+  // Load the full JEI mod for development testing on Forge.
+  localRuntime("mezz.jei:jei-${mc_version}-forge:${jei_version}")
+}
+```
+
+</details>
+
+## Fabric
+
+<details>
+<summary>Fabric Loom</summary>
+
+Add these dependencies to `build.gradle`:
+
+```gradle
+dependencies {
+  // Compile against the JEI API without adding it as a runtime dependency.
   modCompileOnly("mezz.jei:jei-${mc_version}-fabric-api:${jei_version}")
-  // load the full JEI jar for development testing on Fabric
+
+  // Load the full JEI mod for development testing on Fabric.
   modLocalRuntime("mezz.jei:jei-${mc_version}-fabric:${jei_version}")
 }
 ```
 
-# Choose a Version
+</details>
 
-`${mc_version}` gets replaced by your target Minecraft version in the 1.21–1.21.1 range.
-`${jei_version}` gets replaced by the version of JEI you want to use (i.e. `19.5.0.59`)
+## Why compile against the API?
 
-The platform API artifacts depend on `jei-${mc_version}-common-api` in their Maven POMs, so you do not need to declare `common-api` separately.
+Compiling against the API helps keep your integration compatible with JEI updates. The runtime dependency adds JEI to your development game for testing.
 
-For a list of available JEI versions, see the badges below or click any one of them to be take to [the maven listing](https://maven.blamejared.com/mezz/jei/).
-
-* [![Maven metadata URL](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21-neoforge%2Fmaven-metadata.xml&label=NeoForge%201.21)](https://maven.blamejared.com/mezz/jei/jei-1.21-neoforge/maven-metadata.xml)
-* [![Maven metadata URL](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21-fabric%2Fmaven-metadata.xml&label=Fabric%201.21)](https://maven.blamejared.com/mezz/jei/jei-1.21-fabric/maven-metadata.xml)
-* [![Maven metadata URL](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21-forge%2Fmaven-metadata.xml&label=Forge%201.21)](https://maven.blamejared.com/mezz/jei/jei-1.21-forge/maven-metadata.xml)
-* [![Maven metadata URL](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21.1-neoforge%2Fmaven-metadata.xml&label=NeoForge%201.21.1)](https://maven.blamejared.com/mezz/jei/jei-1.21.1-neoforge/maven-metadata.xml)
-* [![Maven metadata URL](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21.1-fabric%2Fmaven-metadata.xml&label=Fabric%201.21.1)](https://maven.blamejared.com/mezz/jei/jei-1.21.1-fabric/maven-metadata.xml)
-* [![Maven metadata URL](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fmaven.blamejared.com%2Fmezz%2Fjei%2Fjei-1.21.1-forge%2Fmaven-metadata.xml&label=Forge%201.21.1)](https://maven.blamejared.com/mezz/jei/jei-1.21.1-forge/maven-metadata.xml)
-
-These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
-
-For this example, your `gradle.properties` would look like this:
-```properties
-mc_version=1.21
-jei_version=19.5.0.59
-```
-
-# Why compile against the API?
-
-The example script only compiles against the API, which is very stable. When you run your mod (runtime), the full JEI will run as well so that you can still test with it in development.
-
-If you make the mistake of compiling against the full mod jar and then use classes from JEI that are not in the API, your mod could break any time JEI updates. 
-
-If you find that you need a feature that is not in the API, be sure to [ask on the issue tracker](https://github.com/mezz/JustEnoughItems/issues).
+If you need an API feature, ask on the [issue tracker](https://github.com/mezz/JustEnoughItems/issues).
